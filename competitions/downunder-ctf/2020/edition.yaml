@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: downunder-ctf-2020
+competition_id: downunder-ctf
+year: 2020
+name: DownUnderCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-09-18'
+  end: '2020-09-20'
+statistics:
+  participant_count: 193
+  challenge_count: null
+references:
+- title: CTFtime event 1084
+  url: https://ctftime.org/event/1084/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DownUnderCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

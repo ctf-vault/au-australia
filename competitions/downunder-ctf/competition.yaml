@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: downunder-ctf
+name: DownUnderCTF
+country: AU
+organizer:
+  name: DownUnderCTF
+  website: null
+website: https://2025.duc.tf/
+description: DownUnderCTF is a capture-the-flag competition organised by DownUnderCTF. The archive contains 6 edition(s), from 2020 to 2025.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/481/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1084
+  url: https://ctftime.org/event/1084/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1312
+  url: https://ctftime.org/event/1312/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1625
+  url: https://ctftime.org/event/1625/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1954
+  url: https://ctftime.org/event/1954/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2284
+  url: https://ctftime.org/event/2284/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2669
+  url: https://ctftime.org/event/2669/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DownUnderCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

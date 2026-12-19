@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: k17-ctf
+name: K17
+country: AU
+organizer:
+  name: K17
+  website: null
+website: https://scoreboard.k17ctf.secso.cc/
+description: K17 is a capture-the-flag competition organised by K17. The archive contains 2 edition(s), from 2025 to 2026.
+metadata:
+  established_year: 2025
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1385/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2902
+  url: https://ctftime.org/event/2902/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3145
+  url: https://ctftime.org/event/3145/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/K17
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

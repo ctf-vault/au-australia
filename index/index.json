@@ -5,609 +5,609 @@
         {
           "divisions": [],
           "name": "BSides Canberra 2021",
-          "path": "competitions/bsidescanberra/2021",
+          "path": "competitions/bsides-canberra-ctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-001",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-001",
                   "name": "Bomb_Disposal",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/001-bomb-disposal",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/001-bomb-disposal",
                   "slug": "001-bomb-disposal"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-002",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-002",
                   "name": "Decrypt_as_a_Service",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/002-decrypt-as-a-service",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/002-decrypt-as-a-service",
                   "slug": "002-decrypt-as-a-service"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-003",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-003",
                   "name": "Despicable_Key",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/003-despicable-key",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/003-despicable-key",
                   "slug": "003-despicable-key"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-004",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-004",
                   "name": "Empty_Vault",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/004-empty-vault",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/004-empty-vault",
                   "slug": "004-empty-vault"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-005",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-005",
                   "name": "Make_RSA_Great_Again",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/005-make-rsa-great-again",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/005-make-rsa-great-again",
                   "slug": "005-make-rsa-great-again"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-006",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-006",
                   "name": "Optimal_Prime",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/006-optimal-prime",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/006-optimal-prime",
                   "slug": "006-optimal-prime"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-007",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-007",
                   "name": "Ordinary_Course_of_Business",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/007-ordinary-course-of-business",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/007-ordinary-course-of-business",
                   "slug": "007-ordinary-course-of-business"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-008",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-008",
                   "name": "Password_Safe",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/008-password-safe",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/008-password-safe",
                   "slug": "008-password-safe"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-009",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-009",
                   "name": "Rot_Away_Rust",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/009-rot-away-rust",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/009-rot-away-rust",
                   "slug": "009-rot-away-rust"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-010",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-010",
                   "name": "Super_Cool_Facts_Server",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/010-super-cool-facts-server",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/010-super-cool-facts-server",
                   "slug": "010-super-cool-facts-server"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-011",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-011",
                   "name": "certs",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/011-certs",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/011-certs",
                   "slug": "011-certs"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsidescanberra-2021-main-crypto-012",
+                  "id": "bsides-canberra-ctf-2021-main-crypto-012",
                   "name": "supergm",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/crypto/012-supergm",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/crypto/012-supergm",
                   "slug": "012-supergm"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-001",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-001",
                   "name": "Cloud_Analysis_Service",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/001-cloud-analysis-service",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/001-cloud-analysis-service",
                   "slug": "001-cloud-analysis-service"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-002",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-002",
                   "name": "Cybears_Drive",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/002-cybears-drive",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/002-cybears-drive",
                   "slug": "002-cybears-drive"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-003",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-003",
                   "name": "Energon_Flux_Monitor_Pt1",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/003-energon-flux-monitor-pt1",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/003-energon-flux-monitor-pt1",
                   "slug": "003-energon-flux-monitor-pt1"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-004",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-004",
                   "name": "memcrashd",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/004-memcrashd",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/004-memcrashd",
                   "slug": "004-memcrashd"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-005",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-005",
                   "name": "memcrashd_alpha",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/005-memcrashd-alpha",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/005-memcrashd-alpha",
                   "slug": "005-memcrashd-alpha"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-006",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-006",
                   "name": "memcrashd_beta",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/006-memcrashd-beta",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/006-memcrashd-beta",
                   "slug": "006-memcrashd-beta"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-007",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-007",
                   "name": "memcrashd_trophy",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/007-memcrashd-trophy",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/007-memcrashd-trophy",
                   "slug": "007-memcrashd-trophy"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-008",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-008",
                   "name": "neophyte_1",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/008-neophyte-1",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/008-neophyte-1",
                   "slug": "008-neophyte-1"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-009",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-009",
                   "name": "nt-ophyte",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/009-nt-ophyte",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/009-nt-ophyte",
                   "slug": "009-nt-ophyte"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-010",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-010",
                   "name": "path.to.flag",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/010-path-to-flag",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/010-path-to-flag",
                   "slug": "010-path-to-flag"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsidescanberra-2021-main-pwn-011",
+                  "id": "bsides-canberra-ctf-2021-main-pwn-011",
                   "name": "secure_service_monitor",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/pwn/011-secure-service-monitor",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/pwn/011-secure-service-monitor",
                   "slug": "011-secure-service-monitor"
                 },
                 {
                   "category": "rev",
-                  "id": "bsidescanberra-2021-main-rev-001",
+                  "id": "bsides-canberra-ctf-2021-main-rev-001",
                   "name": "Archnemesis",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/rev/001-archnemesis",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/rev/001-archnemesis",
                   "slug": "001-archnemesis"
                 },
                 {
                   "category": "rev",
-                  "id": "bsidescanberra-2021-main-rev-002",
+                  "id": "bsides-canberra-ctf-2021-main-rev-002",
                   "name": "Blinkenlights",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/rev/002-blinkenlights",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/rev/002-blinkenlights",
                   "slug": "002-blinkenlights"
                 },
                 {
                   "category": "rev",
-                  "id": "bsidescanberra-2021-main-rev-003",
+                  "id": "bsides-canberra-ctf-2021-main-rev-003",
                   "name": "Carton",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/rev/003-carton",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/rev/003-carton",
                   "slug": "003-carton"
                 },
                 {
                   "category": "rev",
-                  "id": "bsidescanberra-2021-main-rev-004",
+                  "id": "bsides-canberra-ctf-2021-main-rev-004",
                   "name": "No_Cats",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/rev/004-no-cats",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/rev/004-no-cats",
                   "slug": "004-no-cats"
                 },
                 {
                   "category": "rev",
-                  "id": "bsidescanberra-2021-main-rev-005",
+                  "id": "bsides-canberra-ctf-2021-main-rev-005",
                   "name": "Unbeatable_Game",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/rev/005-unbeatable-game",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/rev/005-unbeatable-game",
                   "slug": "005-unbeatable-game"
                 },
                 {
                   "category": "rev",
-                  "id": "bsidescanberra-2021-main-rev-006",
+                  "id": "bsides-canberra-ctf-2021-main-rev-006",
                   "name": "r2c2",
-                  "path": "competitions/bsidescanberra/2021/rounds/main/rev/006-r2c2",
+                  "path": "competitions/bsides-canberra-ctf/2021/rounds/main/rev/006-r2c2",
                   "slug": "006-r2c2"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bsidescanberra/2021/rounds/main"
+              "path": "competitions/bsides-canberra-ctf/2021/rounds/main"
             }
           ],
           "year": 2021
         }
       ],
-      "id": "bsidescanberra",
+      "id": "bsides-canberra-ctf",
       "name": "BSides Canberra",
-      "path": "competitions/bsidescanberra"
+      "path": "competitions/bsides-canberra-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "BushBash 2026",
-          "path": "competitions/bushbash/2026",
+          "path": "competitions/bushbash-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "bushbash-2026-main-crypto-001",
+                  "id": "bushbash-ctf-2026-main-crypto-001",
                   "name": "Beat_Around_The_Bush",
-                  "path": "competitions/bushbash/2026/rounds/main/crypto/001-beat-around-the-bush",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/crypto/001-beat-around-the-bush",
                   "slug": "001-beat-around-the-bush"
                 },
                 {
                   "category": "crypto",
-                  "id": "bushbash-2026-main-crypto-002",
+                  "id": "bushbash-ctf-2026-main-crypto-002",
                   "name": "membership_perks",
-                  "path": "competitions/bushbash/2026/rounds/main/crypto/002-membership-perks",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/crypto/002-membership-perks",
                   "slug": "002-membership-perks"
                 },
                 {
                   "category": "crypto",
-                  "id": "bushbash-2026-main-crypto-003",
+                  "id": "bushbash-ctf-2026-main-crypto-003",
                   "name": "strawberries",
-                  "path": "competitions/bushbash/2026/rounds/main/crypto/003-strawberries",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/crypto/003-strawberries",
                   "slug": "003-strawberries"
                 },
                 {
                   "category": "crypto",
-                  "id": "bushbash-2026-main-crypto-004",
+                  "id": "bushbash-ctf-2026-main-crypto-004",
                   "name": "xored",
-                  "path": "competitions/bushbash/2026/rounds/main/crypto/004-xored",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/crypto/004-xored",
                   "slug": "004-xored"
                 },
                 {
                   "category": "misc",
-                  "id": "bushbash-2026-main-misc-001",
+                  "id": "bushbash-ctf-2026-main-misc-001",
                   "name": "Bliss_I",
-                  "path": "competitions/bushbash/2026/rounds/main/misc/001-bliss-i",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/misc/001-bliss-i",
                   "slug": "001-bliss-i"
                 },
                 {
                   "category": "misc",
-                  "id": "bushbash-2026-main-misc-002",
+                  "id": "bushbash-ctf-2026-main-misc-002",
                   "name": "Signal_Haze",
-                  "path": "competitions/bushbash/2026/rounds/main/misc/002-signal-haze",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/misc/002-signal-haze",
                   "slug": "002-signal-haze"
                 },
                 {
                   "category": "misc",
-                  "id": "bushbash-2026-main-misc-003",
+                  "id": "bushbash-ctf-2026-main-misc-003",
                   "name": "Spiritual_Interception",
-                  "path": "competitions/bushbash/2026/rounds/main/misc/003-spiritual-interception",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/misc/003-spiritual-interception",
                   "slug": "003-spiritual-interception"
                 },
                 {
                   "category": "misc",
-                  "id": "bushbash-2026-main-misc-004",
+                  "id": "bushbash-ctf-2026-main-misc-004",
                   "name": "chip",
-                  "path": "competitions/bushbash/2026/rounds/main/misc/004-chip",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/misc/004-chip",
                   "slug": "004-chip"
                 },
                 {
                   "category": "misc",
-                  "id": "bushbash-2026-main-misc-005",
+                  "id": "bushbash-ctf-2026-main-misc-005",
                   "name": "matrix_secrets",
-                  "path": "competitions/bushbash/2026/rounds/main/misc/005-matrix-secrets",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/misc/005-matrix-secrets",
                   "slug": "005-matrix-secrets"
                 },
                 {
                   "category": "misc",
-                  "id": "bushbash-2026-main-misc-006",
+                  "id": "bushbash-ctf-2026-main-misc-006",
                   "name": "say_the_word_on_beta",
-                  "path": "competitions/bushbash/2026/rounds/main/misc/006-say-the-word-on-beta",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/misc/006-say-the-word-on-beta",
                   "slug": "006-say-the-word-on-beta"
                 },
                 {
                   "category": "osint",
-                  "id": "bushbash-2026-main-osint-001",
+                  "id": "bushbash-ctf-2026-main-osint-001",
                   "name": "The_CSSA_Hackerman_I",
-                  "path": "competitions/bushbash/2026/rounds/main/osint/001-the-cssa-hackerman-i",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/osint/001-the-cssa-hackerman-i",
                   "slug": "001-the-cssa-hackerman-i"
                 },
                 {
                   "category": "osint",
-                  "id": "bushbash-2026-main-osint-002",
+                  "id": "bushbash-ctf-2026-main-osint-002",
                   "name": "The_Eye",
-                  "path": "competitions/bushbash/2026/rounds/main/osint/002-the-eye",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/osint/002-the-eye",
                   "slug": "002-the-eye"
                 },
                 {
                   "category": "pwn",
-                  "id": "bushbash-2026-main-pwn-001",
+                  "id": "bushbash-ctf-2026-main-pwn-001",
                   "name": "cachebrowns",
-                  "path": "competitions/bushbash/2026/rounds/main/pwn/001-cachebrowns",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/pwn/001-cachebrowns",
                   "slug": "001-cachebrowns"
                 },
                 {
                   "category": "rev",
-                  "id": "bushbash-2026-main-rev-001",
+                  "id": "bushbash-ctf-2026-main-rev-001",
                   "name": "Hack_The_Vault_I",
-                  "path": "competitions/bushbash/2026/rounds/main/rev/001-hack-the-vault-i",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/rev/001-hack-the-vault-i",
                   "slug": "001-hack-the-vault-i"
                 },
                 {
                   "category": "rev",
-                  "id": "bushbash-2026-main-rev-002",
+                  "id": "bushbash-ctf-2026-main-rev-002",
                   "name": "Turned_Around",
-                  "path": "competitions/bushbash/2026/rounds/main/rev/002-turned-around",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/rev/002-turned-around",
                   "slug": "002-turned-around"
                 },
                 {
                   "category": "rev",
-                  "id": "bushbash-2026-main-rev-003",
+                  "id": "bushbash-ctf-2026-main-rev-003",
                   "name": "langle_rangle_langle_rangle",
-                  "path": "competitions/bushbash/2026/rounds/main/rev/003-langle-rangle-langle-rangle",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/rev/003-langle-rangle-langle-rangle",
                   "slug": "003-langle-rangle-langle-rangle"
                 },
                 {
                   "category": "rev",
-                  "id": "bushbash-2026-main-rev-004",
+                  "id": "bushbash-ctf-2026-main-rev-004",
                   "name": "langle_rangle_langle_rangle_langle_rangle_langle_rangle_langle_rangle_langle_rangle",
-                  "path": "competitions/bushbash/2026/rounds/main/rev/004-langle-rangle-langle-rangle-langle-rangle-langle-rangle-langle-rangle-langle-rangle",
+                  "path": "competitions/bushbash-ctf/2026/rounds/main/rev/004-langle-rangle-langle-rangle-langle-rangle-langle-rangle-langle-rangle-langle-rangle",
                   "slug": "004-langle-rangle-langle-rangle-langle-rangle-langle-rangle-langle-rangle-langle-rangle"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bushbash/2026/rounds/main"
+              "path": "competitions/bushbash-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "bushbash",
+      "id": "bushbash-ctf",
       "name": "BushBash",
-      "path": "competitions/bushbash"
+      "path": "competitions/bushbash-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "CSS 2026",
-          "path": "competitions/css/2026",
+          "path": "competitions/css-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "css-2026-main-blockchain-001",
+                  "id": "css-ctf-2026-main-blockchain-001",
                   "name": "Gateway",
-                  "path": "competitions/css/2026/rounds/main/blockchain/001-gateway",
+                  "path": "competitions/css-ctf/2026/rounds/main/blockchain/001-gateway",
                   "slug": "001-gateway"
                 },
                 {
                   "category": "blockchain",
-                  "id": "css-2026-main-blockchain-002",
+                  "id": "css-ctf-2026-main-blockchain-002",
                   "name": "Lottery",
-                  "path": "competitions/css/2026/rounds/main/blockchain/002-lottery",
+                  "path": "competitions/css-ctf/2026/rounds/main/blockchain/002-lottery",
                   "slug": "002-lottery"
                 },
                 {
                   "category": "crypto",
-                  "id": "css-2026-main-crypto-001",
+                  "id": "css-ctf-2026-main-crypto-001",
                   "name": "Chimera_Vault",
-                  "path": "competitions/css/2026/rounds/main/crypto/001-chimera-vault",
+                  "path": "competitions/css-ctf/2026/rounds/main/crypto/001-chimera-vault",
                   "slug": "001-chimera-vault"
                 },
                 {
                   "category": "crypto",
-                  "id": "css-2026-main-crypto-002",
+                  "id": "css-ctf-2026-main-crypto-002",
                   "name": "Chrono_I",
-                  "path": "competitions/css/2026/rounds/main/crypto/002-chrono-i",
+                  "path": "competitions/css-ctf/2026/rounds/main/crypto/002-chrono-i",
                   "slug": "002-chrono-i"
                 },
                 {
                   "category": "crypto",
-                  "id": "css-2026-main-crypto-003",
+                  "id": "css-ctf-2026-main-crypto-003",
                   "name": "Severed_Symmetry",
-                  "path": "competitions/css/2026/rounds/main/crypto/003-severed-symmetry",
+                  "path": "competitions/css-ctf/2026/rounds/main/crypto/003-severed-symmetry",
                   "slug": "003-severed-symmetry"
                 },
                 {
                   "category": "forensics",
-                  "id": "css-2026-main-forensics-001",
+                  "id": "css-ctf-2026-main-forensics-001",
                   "name": "Echoes_of_the_Relay",
-                  "path": "competitions/css/2026/rounds/main/forensics/001-echoes-of-the-relay",
+                  "path": "competitions/css-ctf/2026/rounds/main/forensics/001-echoes-of-the-relay",
                   "slug": "001-echoes-of-the-relay"
                 },
                 {
                   "category": "forensics",
-                  "id": "css-2026-main-forensics-002",
+                  "id": "css-ctf-2026-main-forensics-002",
                   "name": "Ghost_Frequency",
-                  "path": "competitions/css/2026/rounds/main/forensics/002-ghost-frequency",
+                  "path": "competitions/css-ctf/2026/rounds/main/forensics/002-ghost-frequency",
                   "slug": "002-ghost-frequency"
                 },
                 {
                   "category": "forensics",
-                  "id": "css-2026-main-forensics-003",
+                  "id": "css-ctf-2026-main-forensics-003",
                   "name": "Signal_Fracture",
-                  "path": "competitions/css/2026/rounds/main/forensics/003-signal-fracture",
+                  "path": "competitions/css-ctf/2026/rounds/main/forensics/003-signal-fracture",
                   "slug": "003-signal-fracture"
                 },
                 {
                   "category": "forensics",
-                  "id": "css-2026-main-forensics-004",
+                  "id": "css-ctf-2026-main-forensics-004",
                   "name": "The_False_Timeline",
-                  "path": "competitions/css/2026/rounds/main/forensics/004-the-false-timeline",
+                  "path": "competitions/css-ctf/2026/rounds/main/forensics/004-the-false-timeline",
                   "slug": "004-the-false-timeline"
                 },
                 {
                   "category": "hardware",
-                  "id": "css-2026-main-hardware-001",
+                  "id": "css-ctf-2026-main-hardware-001",
                   "name": "Lamp_Drill",
-                  "path": "competitions/css/2026/rounds/main/hardware/001-lamp-drill",
+                  "path": "competitions/css-ctf/2026/rounds/main/hardware/001-lamp-drill",
                   "slug": "001-lamp-drill"
                 },
                 {
                   "category": "hardware",
-                  "id": "css-2026-main-hardware-002",
+                  "id": "css-ctf-2026-main-hardware-002",
                   "name": "Silicon_Snare",
-                  "path": "competitions/css/2026/rounds/main/hardware/002-silicon-snare",
+                  "path": "competitions/css-ctf/2026/rounds/main/hardware/002-silicon-snare",
                   "slug": "002-silicon-snare"
                 },
                 {
                   "category": "misc",
-                  "id": "css-2026-main-misc-001",
+                  "id": "css-ctf-2026-main-misc-001",
                   "name": "A_Star_Trail_1",
-                  "path": "competitions/css/2026/rounds/main/misc/001-a-star-trail-1",
+                  "path": "competitions/css-ctf/2026/rounds/main/misc/001-a-star-trail-1",
                   "slug": "001-a-star-trail-1"
                 },
                 {
                   "category": "misc",
-                  "id": "css-2026-main-misc-002",
+                  "id": "css-ctf-2026-main-misc-002",
                   "name": "The_Astrolobe_Overwrite",
-                  "path": "competitions/css/2026/rounds/main/misc/002-the-astrolobe-overwrite",
+                  "path": "competitions/css-ctf/2026/rounds/main/misc/002-the-astrolobe-overwrite",
                   "slug": "002-the-astrolobe-overwrite"
                 },
                 {
                   "category": "osint",
-                  "id": "css-2026-main-osint-001",
+                  "id": "css-ctf-2026-main-osint-001",
                   "name": "2_-1_Senses",
-                  "path": "competitions/css/2026/rounds/main/osint/001-2-1-senses",
+                  "path": "competitions/css-ctf/2026/rounds/main/osint/001-2-1-senses",
                   "slug": "001-2-1-senses"
                 },
                 {
                   "category": "osint",
-                  "id": "css-2026-main-osint-002",
+                  "id": "css-ctf-2026-main-osint-002",
                   "name": "Dead_Faction_Servers",
-                  "path": "competitions/css/2026/rounds/main/osint/002-dead-faction-servers",
+                  "path": "competitions/css-ctf/2026/rounds/main/osint/002-dead-faction-servers",
                   "slug": "002-dead-faction-servers"
                 },
                 {
                   "category": "osint",
-                  "id": "css-2026-main-osint-003",
+                  "id": "css-ctf-2026-main-osint-003",
                   "name": "Server_Juice",
-                  "path": "competitions/css/2026/rounds/main/osint/003-server-juice",
+                  "path": "competitions/css-ctf/2026/rounds/main/osint/003-server-juice",
                   "slug": "003-server-juice"
                 },
                 {
                   "category": "pwn",
-                  "id": "css-2026-main-pwn-001",
+                  "id": "css-ctf-2026-main-pwn-001",
                   "name": "Dockside_Ticket_Office",
-                  "path": "competitions/css/2026/rounds/main/pwn/001-dockside-ticket-office",
+                  "path": "competitions/css-ctf/2026/rounds/main/pwn/001-dockside-ticket-office",
                   "slug": "001-dockside-ticket-office"
                 },
                 {
                   "category": "pwn",
-                  "id": "css-2026-main-pwn-002",
+                  "id": "css-ctf-2026-main-pwn-002",
                   "name": "Kuiper_Belt_Relay_Core",
-                  "path": "competitions/css/2026/rounds/main/pwn/002-kuiper-belt-relay-core",
+                  "path": "competitions/css-ctf/2026/rounds/main/pwn/002-kuiper-belt-relay-core",
                   "slug": "002-kuiper-belt-relay-core"
                 },
                 {
                   "category": "pwn",
-                  "id": "css-2026-main-pwn-003",
+                  "id": "css-ctf-2026-main-pwn-003",
                   "name": "Maintenance_Log",
-                  "path": "competitions/css/2026/rounds/main/pwn/003-maintenance-log",
+                  "path": "competitions/css-ctf/2026/rounds/main/pwn/003-maintenance-log",
                   "slug": "003-maintenance-log"
                 },
                 {
                   "category": "rev",
-                  "id": "css-2026-main-rev-001",
+                  "id": "css-ctf-2026-main-rev-001",
                   "name": "FLAPPY_BOARD",
-                  "path": "competitions/css/2026/rounds/main/rev/001-flappy-board",
+                  "path": "competitions/css-ctf/2026/rounds/main/rev/001-flappy-board",
                   "slug": "001-flappy-board"
                 },
                 {
                   "category": "rev",
-                  "id": "css-2026-main-rev-002",
+                  "id": "css-ctf-2026-main-rev-002",
                   "name": "prince_walk",
-                  "path": "competitions/css/2026/rounds/main/rev/002-prince-walk",
+                  "path": "competitions/css-ctf/2026/rounds/main/rev/002-prince-walk",
                   "slug": "002-prince-walk"
                 },
                 {
                   "category": "stego",
-                  "id": "css-2026-main-stego-001",
+                  "id": "css-ctf-2026-main-stego-001",
                   "name": "Colour_Shift",
-                  "path": "competitions/css/2026/rounds/main/stego/001-colour-shift",
+                  "path": "competitions/css-ctf/2026/rounds/main/stego/001-colour-shift",
                   "slug": "001-colour-shift"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/css/2026/rounds/main"
+              "path": "competitions/css-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "css",
+      "id": "css-ctf",
       "name": "CSS",
-      "path": "competitions/css"
+      "path": "competitions/css-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "DownUnderCTF 2020",
-          "path": "competitions/downunderctf/2020",
+          "path": "competitions/downunder-ctf/2020",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-001",
+                  "id": "downunder-ctf-2020-main-uncategorized-001",
                   "name": "my-first-echo-server",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/001-my-first-echo-server",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/001-my-first-echo-server",
                   "slug": "001-my-first-echo-server"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-002",
+                  "id": "downunder-ctf-2020-main-uncategorized-002",
                   "name": "pwn-or-web",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/002-pwn-or-web",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/002-pwn-or-web",
                   "slug": "002-pwn-or-web"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-003",
+                  "id": "downunder-ctf-2020-main-uncategorized-003",
                   "name": "return-to-what",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/003-return-to-what",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/003-return-to-what",
                   "slug": "003-return-to-what"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-004",
+                  "id": "downunder-ctf-2020-main-uncategorized-004",
                   "name": "return-to-whats-revenge",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/004-return-to-whats-revenge",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/004-return-to-whats-revenge",
                   "slug": "004-return-to-whats-revenge"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-005",
+                  "id": "downunder-ctf-2020-main-uncategorized-005",
                   "name": "shellthis",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/005-shellthis",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/005-shellthis",
                   "slug": "005-shellthis"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-006",
+                  "id": "downunder-ctf-2020-main-uncategorized-006",
                   "name": "vecc",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/006-vecc",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/006-vecc",
                   "slug": "006-vecc"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "downunderctf-2020-main-uncategorized-007",
+                  "id": "downunder-ctf-2020-main-uncategorized-007",
                   "name": "zombie",
-                  "path": "competitions/downunderctf/2020/rounds/main/uncategorized/007-zombie",
+                  "path": "competitions/downunder-ctf/2020/rounds/main/uncategorized/007-zombie",
                   "slug": "007-zombie"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/downunderctf/2020/rounds/main"
+              "path": "competitions/downunder-ctf/2020/rounds/main"
             }
           ],
           "year": 2020
@@ -615,218 +615,218 @@
         {
           "divisions": [],
           "name": "DownUnderCTF 2021",
-          "path": "competitions/downunderctf/2021",
+          "path": "competitions/downunder-ctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "cloud",
-                  "id": "downunderctf-2021-main-cloud-001",
+                  "id": "downunder-ctf-2021-main-cloud-001",
                   "name": "Lost_n_Found",
-                  "path": "competitions/downunderctf/2021/rounds/main/cloud/001-lost-n-found",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/cloud/001-lost-n-found",
                   "slug": "001-lost-n-found"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-001",
+                  "id": "downunder-ctf-2021-main-crypto-001",
                   "name": "1337crypt_v2",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/001-1337crypt-v2",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/001-1337crypt-v2",
                   "slug": "001-1337crypt-v2"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-002",
+                  "id": "downunder-ctf-2021-main-crypto-002",
                   "name": "Break_Me",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/002-break-me",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/002-break-me",
                   "slug": "002-break-me"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-003",
+                  "id": "downunder-ctf-2021-main-crypto-003",
                   "name": "Secuchat",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/003-secuchat",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/003-secuchat",
                   "slug": "003-secuchat"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-004",
+                  "id": "downunder-ctf-2021-main-crypto-004",
                   "name": "Substitution_Cipher_I",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/004-substitution-cipher-i",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/004-substitution-cipher-i",
                   "slug": "004-substitution-cipher-i"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-005",
+                  "id": "downunder-ctf-2021-main-crypto-005",
                   "name": "Substitution_Cipher_II",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/005-substitution-cipher-ii",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/005-substitution-cipher-ii",
                   "slug": "005-substitution-cipher-ii"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-006",
+                  "id": "downunder-ctf-2021-main-crypto-006",
                   "name": "Substitution_Cipher_III",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/006-substitution-cipher-iii",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/006-substitution-cipher-iii",
                   "slug": "006-substitution-cipher-iii"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-007",
+                  "id": "downunder-ctf-2021-main-crypto-007",
                   "name": "power_sign",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/007-power-sign",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/007-power-sign",
                   "slug": "007-power-sign"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-008",
+                  "id": "downunder-ctf-2021-main-crypto-008",
                   "name": "treasure",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/008-treasure",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/008-treasure",
                   "slug": "008-treasure"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2021-main-crypto-009",
+                  "id": "downunder-ctf-2021-main-crypto-009",
                   "name": "yadlp",
-                  "path": "competitions/downunderctf/2021/rounds/main/crypto/009-yadlp",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/crypto/009-yadlp",
                   "slug": "009-yadlp"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-001",
+                  "id": "downunder-ctf-2021-main-pwn-001",
                   "name": "DUCTFnote",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/001-ductfnote",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/001-ductfnote",
                   "slug": "001-ductfnote"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-002",
+                  "id": "downunder-ctf-2021-main-pwn-002",
                   "name": "Leaking_like_a_sieve",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/002-leaking-like-a-sieve",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/002-leaking-like-a-sieve",
                   "slug": "002-leaking-like-a-sieve"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-003",
+                  "id": "downunder-ctf-2021-main-pwn-003",
                   "name": "Oversight",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/003-oversight",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/003-oversight",
                   "slug": "003-oversight"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-004",
+                  "id": "downunder-ctf-2021-main-pwn-004",
                   "name": "babygame",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/004-babygame",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/004-babygame",
                   "slug": "004-babygame"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-005",
+                  "id": "downunder-ctf-2021-main-pwn-005",
                   "name": "deadcode",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/005-deadcode",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/005-deadcode",
                   "slug": "005-deadcode"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-006",
+                  "id": "downunder-ctf-2021-main-pwn-006",
                   "name": "encrypted_note",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/006-encrypted-note",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/006-encrypted-note",
                   "slug": "006-encrypted-note"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-007",
+                  "id": "downunder-ctf-2021-main-pwn-007",
                   "name": "outBackdoor",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/007-outbackdoor",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/007-outbackdoor",
                   "slug": "007-outbackdoor"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-008",
+                  "id": "downunder-ctf-2021-main-pwn-008",
                   "name": "ready_bounce_pwn",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/008-ready-bounce-pwn",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/008-ready-bounce-pwn",
                   "slug": "008-ready-bounce-pwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2021-main-pwn-009",
+                  "id": "downunder-ctf-2021-main-pwn-009",
                   "name": "write_what_where",
-                  "path": "competitions/downunderctf/2021/rounds/main/pwn/009-write-what-where",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/pwn/009-write-what-where",
                   "slug": "009-write-what-where"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-001",
+                  "id": "downunder-ctf-2021-main-rev-001",
                   "name": "Juniperus",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/001-juniperus",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/001-juniperus",
                   "slug": "001-juniperus"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-002",
+                  "id": "downunder-ctf-2021-main-rev-002",
                   "name": "bullet_hell",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/002-bullet-hell",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/002-bullet-hell",
                   "slug": "002-bullet-hell"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-003",
+                  "id": "downunder-ctf-2021-main-rev-003",
                   "name": "connect_the_dots",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/003-connect-the-dots",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/003-connect-the-dots",
                   "slug": "003-connect-the-dots"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-004",
+                  "id": "downunder-ctf-2021-main-rev-004",
                   "name": "flag_checker",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/004-flag-checker",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/004-flag-checker",
                   "slug": "004-flag-checker"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-005",
+                  "id": "downunder-ctf-2021-main-rev-005",
                   "name": "flag_loader",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/005-flag-loader",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/005-flag-loader",
                   "slug": "005-flag-loader"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-006",
+                  "id": "downunder-ctf-2021-main-rev-006",
                   "name": "flag_printer",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/006-flag-printer",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/006-flag-printer",
                   "slug": "006-flag-printer"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2021-main-rev-007",
+                  "id": "downunder-ctf-2021-main-rev-007",
                   "name": "no_strings",
-                  "path": "competitions/downunderctf/2021/rounds/main/rev/007-no-strings",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/rev/007-no-strings",
                   "slug": "007-no-strings"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2021-main-web-001",
+                  "id": "downunder-ctf-2021-main-web-001",
                   "name": "Jasons_Proxy",
-                  "path": "competitions/downunderctf/2021/rounds/main/web/001-jasons-proxy",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/web/001-jasons-proxy",
                   "slug": "001-jasons-proxy"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2021-main-web-002",
+                  "id": "downunder-ctf-2021-main-web-002",
                   "name": "Notepad",
-                  "path": "competitions/downunderctf/2021/rounds/main/web/002-notepad",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/web/002-notepad",
                   "slug": "002-notepad"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2021-main-web-003",
+                  "id": "downunder-ctf-2021-main-web-003",
                   "name": "Zap",
-                  "path": "competitions/downunderctf/2021/rounds/main/web/003-zap",
+                  "path": "competitions/downunder-ctf/2021/rounds/main/web/003-zap",
                   "slug": "003-zap"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/downunderctf/2021/rounds/main"
+              "path": "competitions/downunder-ctf/2021/rounds/main"
             }
           ],
           "year": 2021
@@ -834,281 +834,281 @@
         {
           "divisions": [],
           "name": "DownUnderCTF 2022",
-          "path": "competitions/downunderctf/2022",
+          "path": "competitions/downunder-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2022-main-blockchain-001",
+                  "id": "downunder-ctf-2022-main-blockchain-001",
                   "name": "CryptoCasino",
-                  "path": "competitions/downunderctf/2022/rounds/main/blockchain/001-cryptocasino",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/blockchain/001-cryptocasino",
                   "slug": "001-cryptocasino"
                 },
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2022-main-blockchain-002",
+                  "id": "downunder-ctf-2022-main-blockchain-002",
                   "name": "PrivateLog",
-                  "path": "competitions/downunderctf/2022/rounds/main/blockchain/002-privatelog",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/blockchain/002-privatelog",
                   "slug": "002-privatelog"
                 },
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2022-main-blockchain-003",
+                  "id": "downunder-ctf-2022-main-blockchain-003",
                   "name": "SecretAndEphemeral",
-                  "path": "competitions/downunderctf/2022/rounds/main/blockchain/003-secretandephemeral",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/blockchain/003-secretandephemeral",
                   "slug": "003-secretandephemeral"
                 },
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2022-main-blockchain-004",
+                  "id": "downunder-ctf-2022-main-blockchain-004",
                   "name": "SolveMe",
-                  "path": "competitions/downunderctf/2022/rounds/main/blockchain/004-solveme",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/blockchain/004-solveme",
                   "slug": "004-solveme"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-001",
+                  "id": "downunder-ctf-2022-main-crypto-001",
                   "name": "1337crypt-v3",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/001-1337crypt-v3",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/001-1337crypt-v3",
                   "slug": "001-1337crypt-v3"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-002",
+                  "id": "downunder-ctf-2022-main-crypto-002",
                   "name": "baby-arx",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/002-baby-arx",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/002-baby-arx",
                   "slug": "002-baby-arx"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-003",
+                  "id": "downunder-ctf-2022-main-crypto-003",
                   "name": "cheap-ring-theory",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/003-cheap-ring-theory",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/003-cheap-ring-theory",
                   "slug": "003-cheap-ring-theory"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-004",
+                  "id": "downunder-ctf-2022-main-crypto-004",
                   "name": "faulty-arx",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/004-faulty-arx",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/004-faulty-arx",
                   "slug": "004-faulty-arx"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-005",
+                  "id": "downunder-ctf-2022-main-crypto-005",
                   "name": "kyber",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/005-kyber",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/005-kyber",
                   "slug": "005-kyber"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-006",
+                  "id": "downunder-ctf-2022-main-crypto-006",
                   "name": "oracle-for-block-cipher-enthusiasts",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/006-oracle-for-block-cipher-enthusiasts",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/006-oracle-for-block-cipher-enthusiasts",
                   "slug": "006-oracle-for-block-cipher-enthusiasts"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-007",
+                  "id": "downunder-ctf-2022-main-crypto-007",
                   "name": "rsa-interval-oracle-i",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/007-rsa-interval-oracle-i",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/007-rsa-interval-oracle-i",
                   "slug": "007-rsa-interval-oracle-i"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-008",
+                  "id": "downunder-ctf-2022-main-crypto-008",
                   "name": "rsa-interval-oracle-ii",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/008-rsa-interval-oracle-ii",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/008-rsa-interval-oracle-ii",
                   "slug": "008-rsa-interval-oracle-ii"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-009",
+                  "id": "downunder-ctf-2022-main-crypto-009",
                   "name": "rsa-interval-oracle-iii",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/009-rsa-interval-oracle-iii",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/009-rsa-interval-oracle-iii",
                   "slug": "009-rsa-interval-oracle-iii"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-010",
+                  "id": "downunder-ctf-2022-main-crypto-010",
                   "name": "rsa-interval-oracle-iv",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/010-rsa-interval-oracle-iv",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/010-rsa-interval-oracle-iv",
                   "slug": "010-rsa-interval-oracle-iv"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2022-main-crypto-011",
+                  "id": "downunder-ctf-2022-main-crypto-011",
                   "name": "time-locked",
-                  "path": "competitions/downunderctf/2022/rounds/main/crypto/011-time-locked",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/crypto/011-time-locked",
                   "slug": "011-time-locked"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-001",
+                  "id": "downunder-ctf-2022-main-pwn-001",
                   "name": "babypywn",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/001-babypywn",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/001-babypywn",
                   "slug": "001-babypywn"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-002",
+                  "id": "downunder-ctf-2022-main-pwn-002",
                   "name": "ezpz-pwn",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/002-ezpz-pwn",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/002-ezpz-pwn",
                   "slug": "002-ezpz-pwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-003",
+                  "id": "downunder-ctf-2022-main-pwn-003",
                   "name": "family-tree",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/003-family-tree",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/003-family-tree",
                   "slug": "003-family-tree"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-004",
+                  "id": "downunder-ctf-2022-main-pwn-004",
                   "name": "just-in-kernel",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/004-just-in-kernel",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/004-just-in-kernel",
                   "slug": "004-just-in-kernel"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-005",
+                  "id": "downunder-ctf-2022-main-pwn-005",
                   "name": "kv_db",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/005-kv-db",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/005-kv-db",
                   "slug": "005-kv-db"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-006",
+                  "id": "downunder-ctf-2022-main-pwn-006",
                   "name": "login",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/006-login",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/006-login",
                   "slug": "006-login"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-007",
+                  "id": "downunder-ctf-2022-main-pwn-007",
                   "name": "low-level-web",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/007-low-level-web",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/007-low-level-web",
                   "slug": "007-low-level-web"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-008",
+                  "id": "downunder-ctf-2022-main-pwn-008",
                   "name": "optimal-vee-ate",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/008-optimal-vee-ate",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/008-optimal-vee-ate",
                   "slug": "008-optimal-vee-ate"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-009",
+                  "id": "downunder-ctf-2022-main-pwn-009",
                   "name": "p0ison3d",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/009-p0ison3d",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/009-p0ison3d",
                   "slug": "009-p0ison3d"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2022-main-pwn-010",
+                  "id": "downunder-ctf-2022-main-pwn-010",
                   "name": "pac",
-                  "path": "competitions/downunderctf/2022/rounds/main/pwn/010-pac",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/pwn/010-pac",
                   "slug": "010-pac"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-001",
+                  "id": "downunder-ctf-2022-main-rev-001",
                   "name": "Clicky",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/001-clicky",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/001-clicky",
                   "slug": "001-clicky"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-002",
+                  "id": "downunder-ctf-2022-main-rev-002",
                   "name": "LegitAppNotRansomware",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/002-legitappnotransomware",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/002-legitappnotransomware",
                   "slug": "002-legitappnotransomware"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-003",
+                  "id": "downunder-ctf-2022-main-rev-003",
                   "name": "artisan",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/003-artisan",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/003-artisan",
                   "slug": "003-artisan"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-004",
+                  "id": "downunder-ctf-2022-main-rev-004",
                   "name": "click_the_flag",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/004-click-the-flag",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/004-click-the-flag",
                   "slug": "004-click-the-flag"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-005",
+                  "id": "downunder-ctf-2022-main-rev-005",
                   "name": "ezpz-rev",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/005-ezpz-rev",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/005-ezpz-rev",
                   "slug": "005-ezpz-rev"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-006",
+                  "id": "downunder-ctf-2022-main-rev-006",
                   "name": "js_lock",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/006-js-lock",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/006-js-lock",
                   "slug": "006-js-lock"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-007",
+                  "id": "downunder-ctf-2022-main-rev-007",
                   "name": "source_provided",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/007-source-provided",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/007-source-provided",
                   "slug": "007-source-provided"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2022-main-rev-008",
+                  "id": "downunder-ctf-2022-main-rev-008",
                   "name": "xva",
-                  "path": "competitions/downunderctf/2022/rounds/main/rev/008-xva",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/rev/008-xva",
                   "slug": "008-xva"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2022-main-web-001",
+                  "id": "downunder-ctf-2022-main-web-001",
                   "name": "dyslexxec",
-                  "path": "competitions/downunderctf/2022/rounds/main/web/001-dyslexxec",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/web/001-dyslexxec",
                   "slug": "001-dyslexxec"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2022-main-web-002",
+                  "id": "downunder-ctf-2022-main-web-002",
                   "name": "minimal-php",
-                  "path": "competitions/downunderctf/2022/rounds/main/web/002-minimal-php",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/web/002-minimal-php",
                   "slug": "002-minimal-php"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2022-main-web-003",
+                  "id": "downunder-ctf-2022-main-web-003",
                   "name": "no-symlink",
-                  "path": "competitions/downunderctf/2022/rounds/main/web/003-no-symlink",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/web/003-no-symlink",
                   "slug": "003-no-symlink"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2022-main-web-004",
+                  "id": "downunder-ctf-2022-main-web-004",
                   "name": "noteworthy",
-                  "path": "competitions/downunderctf/2022/rounds/main/web/004-noteworthy",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/web/004-noteworthy",
                   "slug": "004-noteworthy"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2022-main-web-005",
+                  "id": "downunder-ctf-2022-main-web-005",
                   "name": "sqli2022",
-                  "path": "competitions/downunderctf/2022/rounds/main/web/005-sqli2022",
+                  "path": "competitions/downunder-ctf/2022/rounds/main/web/005-sqli2022",
                   "slug": "005-sqli2022"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/downunderctf/2022/rounds/main"
+              "path": "competitions/downunder-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -1116,393 +1116,393 @@
         {
           "divisions": [],
           "name": "DownUnderCTF 2023",
-          "path": "competitions/downunderctf/2023",
+          "path": "competitions/downunder-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2023-main-blockchain-001",
+                  "id": "downunder-ctf-2023-main-blockchain-001",
                   "name": "Another_Please",
-                  "path": "competitions/downunderctf/2023/rounds/main/blockchain/001-another-please",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/blockchain/001-another-please",
                   "slug": "001-another-please"
                 },
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2023-main-blockchain-002",
+                  "id": "downunder-ctf-2023-main-blockchain-002",
                   "name": "Eight_Five_Four_Five",
-                  "path": "competitions/downunderctf/2023/rounds/main/blockchain/002-eight-five-four-five",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/blockchain/002-eight-five-four-five",
                   "slug": "002-eight-five-four-five"
                 },
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2023-main-blockchain-003",
+                  "id": "downunder-ctf-2023-main-blockchain-003",
                   "name": "Immutable",
-                  "path": "competitions/downunderctf/2023/rounds/main/blockchain/003-immutable",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/blockchain/003-immutable",
                   "slug": "003-immutable"
                 },
                 {
                   "category": "blockchain",
-                  "id": "downunderctf-2023-main-blockchain-004",
+                  "id": "downunder-ctf-2023-main-blockchain-004",
                   "name": "Monkeing_Around",
-                  "path": "competitions/downunderctf/2023/rounds/main/blockchain/004-monkeing-around",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/blockchain/004-monkeing-around",
                   "slug": "004-monkeing-around"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-001",
+                  "id": "downunder-ctf-2023-main-crypto-001",
                   "name": "apbq_rsa_i",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/001-apbq-rsa-i",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/001-apbq-rsa-i",
                   "slug": "001-apbq-rsa-i"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-002",
+                  "id": "downunder-ctf-2023-main-crypto-002",
                   "name": "apbq_rsa_ii",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/002-apbq-rsa-ii",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/002-apbq-rsa-ii",
                   "slug": "002-apbq-rsa-ii"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-003",
+                  "id": "downunder-ctf-2023-main-crypto-003",
                   "name": "complementary",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/003-complementary",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/003-complementary",
                   "slug": "003-complementary"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-004",
+                  "id": "downunder-ctf-2023-main-crypto-004",
                   "name": "dilithium",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/004-dilithium",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/004-dilithium",
                   "slug": "004-dilithium"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-005",
+                  "id": "downunder-ctf-2023-main-crypto-005",
                   "name": "encrypted_mail",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/005-encrypted-mail",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/005-encrypted-mail",
                   "slug": "005-encrypted-mail"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-006",
+                  "id": "downunder-ctf-2023-main-crypto-006",
                   "name": "flag_art",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/006-flag-art",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/006-flag-art",
                   "slug": "006-flag-art"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-007",
+                  "id": "downunder-ctf-2023-main-crypto-007",
                   "name": "fnv",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/007-fnv",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/007-fnv",
                   "slug": "007-fnv"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-008",
+                  "id": "downunder-ctf-2023-main-crypto-008",
                   "name": "handshake",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/008-handshake",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/008-handshake",
                   "slug": "008-handshake"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-009",
+                  "id": "downunder-ctf-2023-main-crypto-009",
                   "name": "hhhhh",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/009-hhhhh",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/009-hhhhh",
                   "slug": "009-hhhhh"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-010",
+                  "id": "downunder-ctf-2023-main-crypto-010",
                   "name": "lcg_card_gimmicks",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/010-lcg-card-gimmicks",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/010-lcg-card-gimmicks",
                   "slug": "010-lcg-card-gimmicks"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2023-main-crypto-011",
+                  "id": "downunder-ctf-2023-main-crypto-011",
                   "name": "randomly_chosen",
-                  "path": "competitions/downunderctf/2023/rounds/main/crypto/011-randomly-chosen",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/crypto/011-randomly-chosen",
                   "slug": "011-randomly-chosen"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-001",
+                  "id": "downunder-ctf-2023-main-misc-001",
                   "name": "My_First_C_Program",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/001-my-first-c-program",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/001-my-first-c-program",
                   "slug": "001-my-first-c-program"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-002",
+                  "id": "downunder-ctf-2023-main-misc-002",
                   "name": "Needle_In_IAM",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/002-needle-in-iam",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/002-needle-in-iam",
                   "slug": "002-needle-in-iam"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-003",
+                  "id": "downunder-ctf-2023-main-misc-003",
                   "name": "Smart_Calculator",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/003-smart-calculator",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/003-smart-calculator",
                   "slug": "003-smart-calculator"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-004",
+                  "id": "downunder-ctf-2023-main-misc-004",
                   "name": "Welcome_to_DUCTF",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/004-welcome-to-ductf",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/004-welcome-to-ductf",
                   "slug": "004-welcome-to-ductf"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-005",
+                  "id": "downunder-ctf-2023-main-misc-005",
                   "name": "baby_ruby",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/005-baby-ruby",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/005-baby-ruby",
                   "slug": "005-baby-ruby"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-006",
+                  "id": "downunder-ctf-2023-main-misc-006",
                   "name": "blinkybill",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/006-blinkybill",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/006-blinkybill",
                   "slug": "006-blinkybill"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-007",
+                  "id": "downunder-ctf-2023-main-misc-007",
                   "name": "daas",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/007-daas",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/007-daas",
                   "slug": "007-daas"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-008",
+                  "id": "downunder-ctf-2023-main-misc-008",
                   "name": "impossible",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/008-impossible",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/008-impossible",
                   "slug": "008-impossible"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-009",
+                  "id": "downunder-ctf-2023-main-misc-009",
                   "name": "mini_dns_server",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/009-mini-dns-server",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/009-mini-dns-server",
                   "slug": "009-mini-dns-server"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2023-main-misc-010",
+                  "id": "downunder-ctf-2023-main-misc-010",
                   "name": "real_baby_ruby",
-                  "path": "competitions/downunderctf/2023/rounds/main/misc/010-real-baby-ruby",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/misc/010-real-baby-ruby",
                   "slug": "010-real-baby-ruby"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-001",
+                  "id": "downunder-ctf-2023-main-pwn-001",
                   "name": "baby_crm",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/001-baby-crm",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/001-baby-crm",
                   "slug": "001-baby-crm"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-002",
+                  "id": "downunder-ctf-2023-main-pwn-002",
                   "name": "binary_mail",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/002-binary-mail",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/002-binary-mail",
                   "slug": "002-binary-mail"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-003",
+                  "id": "downunder-ctf-2023-main-pwn-003",
                   "name": "confusing",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/003-confusing",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/003-confusing",
                   "slug": "003-confusing"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-004",
+                  "id": "downunder-ctf-2023-main-pwn-004",
                   "name": "downunderflow",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/004-downunderflow",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/004-downunderflow",
                   "slug": "004-downunderflow"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-005",
+                  "id": "downunder-ctf-2023-main-pwn-005",
                   "name": "one_byte",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/005-one-byte",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/005-one-byte",
                   "slug": "005-one-byte"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-006",
+                  "id": "downunder-ctf-2023-main-pwn-006",
                   "name": "roppenheimer",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/006-roppenheimer",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/006-roppenheimer",
                   "slug": "006-roppenheimer"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-007",
+                  "id": "downunder-ctf-2023-main-pwn-007",
                   "name": "safe_calculator",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/007-safe-calculator",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/007-safe-calculator",
                   "slug": "007-safe-calculator"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-008",
+                  "id": "downunder-ctf-2023-main-pwn-008",
                   "name": "shifty_mem",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/008-shifty-mem",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/008-shifty-mem",
                   "slug": "008-shifty-mem"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-009",
+                  "id": "downunder-ctf-2023-main-pwn-009",
                   "name": "the_great_escape",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/009-the-great-escape",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/009-the-great-escape",
                   "slug": "009-the-great-escape"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2023-main-pwn-010",
+                  "id": "downunder-ctf-2023-main-pwn-010",
                   "name": "vroom_vroom",
-                  "path": "competitions/downunderctf/2023/rounds/main/pwn/010-vroom-vroom",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/pwn/010-vroom-vroom",
                   "slug": "010-vroom-vroom"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-001",
+                  "id": "downunder-ctf-2023-main-rev-001",
                   "name": "All_Fathers_Wisdom",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/001-all-fathers-wisdom",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/001-all-fathers-wisdom",
                   "slug": "001-all-fathers-wisdom"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-002",
+                  "id": "downunder-ctf-2023-main-rev-002",
                   "name": "SPACEGAME",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/002-spacegame",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/002-spacegame",
                   "slug": "002-spacegame"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-003",
+                  "id": "downunder-ctf-2023-main-rev-003",
                   "name": "advanced_vector_expositions",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/003-advanced-vector-expositions",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/003-advanced-vector-expositions",
                   "slug": "003-advanced-vector-expositions"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-004",
+                  "id": "downunder-ctf-2023-main-rev-004",
                   "name": "masked_squares_flag_checker",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/004-masked-squares-flag-checker",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/004-masked-squares-flag-checker",
                   "slug": "004-masked-squares-flag-checker"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-005",
+                  "id": "downunder-ctf-2023-main-rev-005",
                   "name": "number_theoretic_flag_checker",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/005-number-theoretic-flag-checker",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/005-number-theoretic-flag-checker",
                   "slug": "005-number-theoretic-flag-checker"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-006",
+                  "id": "downunder-ctf-2023-main-rev-006",
                   "name": "pyny",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/006-pyny",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/006-pyny",
                   "slug": "006-pyny"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-007",
+                  "id": "downunder-ctf-2023-main-rev-007",
                   "name": "sideways",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/007-sideways",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/007-sideways",
                   "slug": "007-sideways"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2023-main-rev-008",
+                  "id": "downunder-ctf-2023-main-rev-008",
                   "name": "wrong_signal",
-                  "path": "competitions/downunderctf/2023/rounds/main/rev/008-wrong-signal",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/rev/008-wrong-signal",
                   "slug": "008-wrong-signal"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-001",
+                  "id": "downunder-ctf-2023-main-web-001",
                   "name": "0day_blog",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/001-0day-blog",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/001-0day-blog",
                   "slug": "001-0day-blog"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-002",
+                  "id": "downunder-ctf-2023-main-web-002",
                   "name": "actually_proxed",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/002-actually-proxed",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/002-actually-proxed",
                   "slug": "002-actually-proxed"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-003",
+                  "id": "downunder-ctf-2023-main-web-003",
                   "name": "cgi_fridays",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/003-cgi-fridays",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/003-cgi-fridays",
                   "slug": "003-cgi-fridays"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-004",
+                  "id": "downunder-ctf-2023-main-web-004",
                   "name": "crossed_monkes",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/004-crossed-monkes",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/004-crossed-monkes",
                   "slug": "004-crossed-monkes"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-005",
+                  "id": "downunder-ctf-2023-main-web-005",
                   "name": "grades_grades_grades",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/005-grades-grades-grades",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/005-grades-grades-grades",
                   "slug": "005-grades-grades-grades"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-006",
+                  "id": "downunder-ctf-2023-main-web-006",
                   "name": "proxed",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/006-proxed",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/006-proxed",
                   "slug": "006-proxed"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-007",
+                  "id": "downunder-ctf-2023-main-web-007",
                   "name": "secure_blog",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/007-secure-blog",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/007-secure-blog",
                   "slug": "007-secure-blog"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-008",
+                  "id": "downunder-ctf-2023-main-web-008",
                   "name": "smooth_jazz",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/008-smooth-jazz",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/008-smooth-jazz",
                   "slug": "008-smooth-jazz"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-009",
+                  "id": "downunder-ctf-2023-main-web-009",
                   "name": "static_file_server",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/009-static-file-server",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/009-static-file-server",
                   "slug": "009-static-file-server"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-010",
+                  "id": "downunder-ctf-2023-main-web-010",
                   "name": "strapi_in",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/010-strapi-in",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/010-strapi-in",
                   "slug": "010-strapi-in"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2023-main-web-011",
+                  "id": "downunder-ctf-2023-main-web-011",
                   "name": "xxd_server",
-                  "path": "competitions/downunderctf/2023/rounds/main/web/011-xxd-server",
+                  "path": "competitions/downunder-ctf/2023/rounds/main/web/011-xxd-server",
                   "slug": "011-xxd-server"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/downunderctf/2023/rounds/main"
+              "path": "competitions/downunder-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -1510,407 +1510,407 @@
         {
           "divisions": [],
           "name": "DownUnderCTF 2024",
-          "path": "competitions/downunderctf/2024",
+          "path": "competitions/downunder-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-001",
+                  "id": "downunder-ctf-2024-main-crypto-001",
                   "name": "AES",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/001-aes",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/001-aes",
                   "slug": "001-aes"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-002",
+                  "id": "downunder-ctf-2024-main-crypto-002",
                   "name": "Poly1305_OTM",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/002-poly1305-otm",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/002-poly1305-otm",
                   "slug": "002-poly1305-otm"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-003",
+                  "id": "downunder-ctf-2024-main-crypto-003",
                   "name": "V_for_Vieta",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/003-v-for-vieta",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/003-v-for-vieta",
                   "slug": "003-v-for-vieta"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-004",
+                  "id": "downunder-ctf-2024-main-crypto-004",
                   "name": "decrypt_then_eval",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/004-decrypt-then-eval",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/004-decrypt-then-eval",
                   "slug": "004-decrypt-then-eval"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-005",
+                  "id": "downunder-ctf-2024-main-crypto-005",
                   "name": "kyber_decryption_oracle",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/005-kyber-decryption-oracle",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/005-kyber-decryption-oracle",
                   "slug": "005-kyber-decryption-oracle"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-006",
+                  "id": "downunder-ctf-2024-main-crypto-006",
                   "name": "my_array_generator",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/006-my-array-generator",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/006-my-array-generator",
                   "slug": "006-my-array-generator"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-007",
+                  "id": "downunder-ctf-2024-main-crypto-007",
                   "name": "shufflebox",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/007-shufflebox",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/007-shufflebox",
                   "slug": "007-shufflebox"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-008",
+                  "id": "downunder-ctf-2024-main-crypto-008",
                   "name": "super_party_computation",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/008-super-party-computation",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/008-super-party-computation",
                   "slug": "008-super-party-computation"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2024-main-crypto-009",
+                  "id": "downunder-ctf-2024-main-crypto-009",
                   "name": "three_line",
-                  "path": "competitions/downunderctf/2024/rounds/main/crypto/009-three-line",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/crypto/009-three-line",
                   "slug": "009-three-line"
                 },
                 {
                   "category": "forensics",
-                  "id": "downunderctf-2024-main-forensics-001",
+                  "id": "downunder-ctf-2024-main-forensics-001",
                   "name": "Babys_First_Forensics",
-                  "path": "competitions/downunderctf/2024/rounds/main/forensics/001-babys-first-forensics",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/forensics/001-babys-first-forensics",
                   "slug": "001-babys-first-forensics"
                 },
                 {
                   "category": "forensics",
-                  "id": "downunderctf-2024-main-forensics-002",
+                  "id": "downunder-ctf-2024-main-forensics-002",
                   "name": "Bad_Policies",
-                  "path": "competitions/downunderctf/2024/rounds/main/forensics/002-bad-policies",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/forensics/002-bad-policies",
                   "slug": "002-bad-policies"
                 },
                 {
                   "category": "forensics",
-                  "id": "downunderctf-2024-main-forensics-003",
+                  "id": "downunder-ctf-2024-main-forensics-003",
                   "name": "Macro_Magic",
-                  "path": "competitions/downunderctf/2024/rounds/main/forensics/003-macro-magic",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/forensics/003-macro-magic",
                   "slug": "003-macro-magic"
                 },
                 {
                   "category": "forensics",
-                  "id": "downunderctf-2024-main-forensics-004",
+                  "id": "downunder-ctf-2024-main-forensics-004",
                   "name": "SAM_I_AM",
-                  "path": "competitions/downunderctf/2024/rounds/main/forensics/004-sam-i-am",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/forensics/004-sam-i-am",
                   "slug": "004-sam-i-am"
                 },
                 {
                   "category": "forensics",
-                  "id": "downunderctf-2024-main-forensics-005",
+                  "id": "downunder-ctf-2024-main-forensics-005",
                   "name": "emuc2",
-                  "path": "competitions/downunderctf/2024/rounds/main/forensics/005-emuc2",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/forensics/005-emuc2",
                   "slug": "005-emuc2"
                 },
                 {
                   "category": "hardware",
-                  "id": "downunderctf-2024-main-hardware-001",
+                  "id": "downunder-ctf-2024-main-hardware-001",
                   "name": "Crash_Landing",
-                  "path": "competitions/downunderctf/2024/rounds/main/hardware/001-crash-landing",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/hardware/001-crash-landing",
                   "slug": "001-crash-landing"
                 },
                 {
                   "category": "hardware",
-                  "id": "downunderctf-2024-main-hardware-002",
+                  "id": "downunder-ctf-2024-main-hardware-002",
                   "name": "DUCTF",
-                  "path": "competitions/downunderctf/2024/rounds/main/hardware/002-ductf",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/hardware/002-ductf",
                   "slug": "002-ductf"
                 },
                 {
                   "category": "hardware",
-                  "id": "downunderctf-2024-main-hardware-003",
+                  "id": "downunder-ctf-2024-main-hardware-003",
                   "name": "I_See",
-                  "path": "competitions/downunderctf/2024/rounds/main/hardware/003-i-see",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/hardware/003-i-see",
                   "slug": "003-i-see"
                 },
                 {
                   "category": "hardware",
-                  "id": "downunderctf-2024-main-hardware-004",
+                  "id": "downunder-ctf-2024-main-hardware-004",
                   "name": "Sounds_Nice",
-                  "path": "competitions/downunderctf/2024/rounds/main/hardware/004-sounds-nice",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/hardware/004-sounds-nice",
                   "slug": "004-sounds-nice"
                 },
                 {
                   "category": "hardware",
-                  "id": "downunderctf-2024-main-hardware-005",
+                  "id": "downunder-ctf-2024-main-hardware-005",
                   "name": "The_Door",
-                  "path": "competitions/downunderctf/2024/rounds/main/hardware/005-the-door",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/hardware/005-the-door",
                   "slug": "005-the-door"
                 },
                 {
                   "category": "hardware",
-                  "id": "downunderctf-2024-main-hardware-006",
+                  "id": "downunder-ctf-2024-main-hardware-006",
                   "name": "sirkit",
-                  "path": "competitions/downunderctf/2024/rounds/main/hardware/006-sirkit",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/hardware/006-sirkit",
                   "slug": "006-sirkit"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-001",
+                  "id": "downunder-ctf-2024-main-misc-001",
                   "name": "DNAdecay",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/001-dnadecay",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/001-dnadecay",
                   "slug": "001-dnadecay"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-002",
+                  "id": "downunder-ctf-2024-main-misc-002",
                   "name": "Intercepted_Transmissions",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/002-intercepted-transmissions",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/002-intercepted-transmissions",
                   "slug": "002-intercepted-transmissions"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-003",
+                  "id": "downunder-ctf-2024-main-misc-003",
                   "name": "Wacky_Recipe",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/003-wacky-recipe",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/003-wacky-recipe",
                   "slug": "003-wacky-recipe"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-004",
+                  "id": "downunder-ctf-2024-main-misc-004",
                   "name": "WebSocket_VPN",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/004-websocket-vpn",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/004-websocket-vpn",
                   "slug": "004-websocket-vpn"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-005",
+                  "id": "downunder-ctf-2024-main-misc-005",
                   "name": "pkijs_eq",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/005-pkijs-eq",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/005-pkijs-eq",
                   "slug": "005-pkijs-eq"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-006",
+                  "id": "downunder-ctf-2024-main-misc-006",
                   "name": "pkijs_lt",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/006-pkijs-lt",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/006-pkijs-lt",
                   "slug": "006-pkijs-lt"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-007",
+                  "id": "downunder-ctf-2024-main-misc-007",
                   "name": "the_other_minimal_php",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/007-the-other-minimal-php",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/007-the-other-minimal-php",
                   "slug": "007-the-other-minimal-php"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2024-main-misc-008",
+                  "id": "downunder-ctf-2024-main-misc-008",
                   "name": "tldr_please_summarise",
-                  "path": "competitions/downunderctf/2024/rounds/main/misc/008-tldr-please-summarise",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/misc/008-tldr-please-summarise",
                   "slug": "008-tldr-please-summarise"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2024-main-osint-001",
+                  "id": "downunder-ctf-2024-main-osint-001",
                   "name": "Bridget_Lives",
-                  "path": "competitions/downunderctf/2024/rounds/main/osint/001-bridget-lives",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/osint/001-bridget-lives",
                   "slug": "001-bridget-lives"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2024-main-osint-002",
+                  "id": "downunder-ctf-2024-main-osint-002",
                   "name": "Theyre_Making_Decoys",
-                  "path": "competitions/downunderctf/2024/rounds/main/osint/002-theyre-making-decoys",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/osint/002-theyre-making-decoys",
                   "slug": "002-theyre-making-decoys"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2024-main-osint-003",
+                  "id": "downunder-ctf-2024-main-osint-003",
                   "name": "cityviews",
-                  "path": "competitions/downunderctf/2024/rounds/main/osint/003-cityviews",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/osint/003-cityviews",
                   "slug": "003-cityviews"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2024-main-osint-004",
+                  "id": "downunder-ctf-2024-main-osint-004",
                   "name": "offtheramp",
-                  "path": "competitions/downunderctf/2024/rounds/main/osint/004-offtheramp",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/osint/004-offtheramp",
                   "slug": "004-offtheramp"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-001",
+                  "id": "downunder-ctf-2024-main-pwn-001",
                   "name": "ESPecially_secure_boot",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/001-especially-secure-boot",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/001-especially-secure-boot",
                   "slug": "001-especially-secure-boot"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-002",
+                  "id": "downunder-ctf-2024-main-pwn-002",
                   "name": "Faulty_Kernel",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/002-faulty-kernel",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/002-faulty-kernel",
                   "slug": "002-faulty-kernel"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-003",
+                  "id": "downunder-ctf-2024-main-pwn-003",
                   "name": "pac_shell",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/003-pac-shell",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/003-pac-shell",
                   "slug": "003-pac-shell"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-004",
+                  "id": "downunder-ctf-2024-main-pwn-004",
                   "name": "sheep_farm_simulator",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/004-sheep-farm-simulator",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/004-sheep-farm-simulator",
                   "slug": "004-sheep-farm-simulator"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-005",
+                  "id": "downunder-ctf-2024-main-pwn-005",
                   "name": "sign_in",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/005-sign-in",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/005-sign-in",
                   "slug": "005-sign-in"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-006",
+                  "id": "downunder-ctf-2024-main-pwn-006",
                   "name": "vector_overflow",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/006-vector-overflow",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/006-vector-overflow",
                   "slug": "006-vector-overflow"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2024-main-pwn-007",
+                  "id": "downunder-ctf-2024-main-pwn-007",
                   "name": "yawa",
-                  "path": "competitions/downunderctf/2024/rounds/main/pwn/007-yawa",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/pwn/007-yawa",
                   "slug": "007-yawa"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-001",
+                  "id": "downunder-ctf-2024-main-rev-001",
                   "name": "Ternary_Brained",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/001-ternary-brained",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/001-ternary-brained",
                   "slug": "001-ternary-brained"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-002",
+                  "id": "downunder-ctf-2024-main-rev-002",
                   "name": "adorable_encrypted_animal",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/002-adorable-encrypted-animal",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/002-adorable-encrypted-animal",
                   "slug": "002-adorable-encrypted-animal"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-003",
+                  "id": "downunder-ctf-2024-main-rev-003",
                   "name": "average_assembly_assignment",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/003-average-assembly-assignment",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/003-average-assembly-assignment",
                   "slug": "003-average-assembly-assignment"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-004",
+                  "id": "downunder-ctf-2024-main-rev-004",
                   "name": "dungeon",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/004-dungeon",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/004-dungeon",
                   "slug": "004-dungeon"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-005",
+                  "id": "downunder-ctf-2024-main-rev-005",
                   "name": "number_mashing",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/005-number-mashing",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/005-number-mashing",
                   "slug": "005-number-mashing"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-006",
+                  "id": "downunder-ctf-2024-main-rev-006",
                   "name": "pressing_buttons",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/006-pressing-buttons",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/006-pressing-buttons",
                   "slug": "006-pressing-buttons"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-007",
+                  "id": "downunder-ctf-2024-main-rev-007",
                   "name": "rusty_vault",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/007-rusty-vault",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/007-rusty-vault",
                   "slug": "007-rusty-vault"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2024-main-rev-008",
+                  "id": "downunder-ctf-2024-main-rev-008",
                   "name": "sssshhhh",
-                  "path": "competitions/downunderctf/2024/rounds/main/rev/008-sssshhhh",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/rev/008-sssshhhh",
                   "slug": "008-sssshhhh"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-001",
+                  "id": "downunder-ctf-2024-main-web-001",
                   "name": "Prisoner_Processor",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/001-prisoner-processor",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/001-prisoner-processor",
                   "slug": "001-prisoner-processor"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-002",
+                  "id": "downunder-ctf-2024-main-web-002",
                   "name": "co2",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/002-co2",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/002-co2",
                   "slug": "002-co2"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-003",
+                  "id": "downunder-ctf-2024-main-web-003",
                   "name": "co2v2",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/003-co2v2",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/003-co2v2",
                   "slug": "003-co2v2"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-004",
+                  "id": "downunder-ctf-2024-main-web-004",
                   "name": "hah_got_em",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/004-hah-got-em",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/004-hah-got-em",
                   "slug": "004-hah-got-em"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-005",
+                  "id": "downunder-ctf-2024-main-web-005",
                   "name": "i_am_confusion",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/005-i-am-confusion",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/005-i-am-confusion",
                   "slug": "005-i-am-confusion"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-006",
+                  "id": "downunder-ctf-2024-main-web-006",
                   "name": "parrot_the_emu",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/006-parrot-the-emu",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/006-parrot-the-emu",
                   "slug": "006-parrot-the-emu"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-007",
+                  "id": "downunder-ctf-2024-main-web-007",
                   "name": "sniffy",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/007-sniffy",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/007-sniffy",
                   "slug": "007-sniffy"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-008",
+                  "id": "downunder-ctf-2024-main-web-008",
                   "name": "waifu",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/008-waifu",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/008-waifu",
                   "slug": "008-waifu"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2024-main-web-009",
+                  "id": "downunder-ctf-2024-main-web-009",
                   "name": "zoo_feedback_form",
-                  "path": "competitions/downunderctf/2024/rounds/main/web/009-zoo-feedback-form",
+                  "path": "competitions/downunder-ctf/2024/rounds/main/web/009-zoo-feedback-form",
                   "slug": "009-zoo-feedback-form"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/downunderctf/2024/rounds/main"
+              "path": "competitions/downunder-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
@@ -1918,570 +1918,570 @@
         {
           "divisions": [],
           "name": "DownUnderCTF 2025",
-          "path": "competitions/downunderctf/2025",
+          "path": "competitions/downunder-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "ai",
-                  "id": "downunderctf-2025-main-ai-001",
+                  "id": "downunder-ctf-2025-main-ai-001",
                   "name": "ductfbank_1",
-                  "path": "competitions/downunderctf/2025/rounds/main/ai/001-ductfbank-1",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/ai/001-ductfbank-1",
                   "slug": "001-ductfbank-1"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-001",
+                  "id": "downunder-ctf-2025-main-beginner-001",
                   "name": "As_per_my_last_email...",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/001-as-per-my-last-email",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/001-as-per-my-last-email",
                   "slug": "001-as-per-my-last-email"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-002",
+                  "id": "downunder-ctf-2025-main-beginner-002",
                   "name": "Down_To_Modulate_Frequenciesi",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/002-down-to-modulate-frequenciesi",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/002-down-to-modulate-frequenciesi",
                   "slug": "002-down-to-modulate-frequenciesi"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-003",
+                  "id": "downunder-ctf-2025-main-beginner-003",
                   "name": "Network_Disk_Forensics",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/003-network-disk-forensics",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/003-network-disk-forensics",
                   "slug": "003-network-disk-forensics"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-004",
+                  "id": "downunder-ctf-2025-main-beginner-004",
                   "name": "corporate_cliche",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/004-corporate-cliche",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/004-corporate-cliche",
                   "slug": "004-corporate-cliche"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-005",
+                  "id": "downunder-ctf-2025-main-beginner-005",
                   "name": "hungry_hungry_caterpillar",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/005-hungry-hungry-caterpillar",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/005-hungry-hungry-caterpillar",
                   "slug": "005-hungry-hungry-caterpillar"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-006",
+                  "id": "downunder-ctf-2025-main-beginner-006",
                   "name": "kick_the_bucket",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/006-kick-the-bucket",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/006-kick-the-bucket",
                   "slug": "006-kick-the-bucket"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-007",
+                  "id": "downunder-ctf-2025-main-beginner-007",
                   "name": "philtered",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/007-philtered",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/007-philtered",
                   "slug": "007-philtered"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-008",
+                  "id": "downunder-ctf-2025-main-beginner-008",
                   "name": "secure_email_attachments",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/008-secure-email-attachments",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/008-secure-email-attachments",
                   "slug": "008-secure-email-attachments"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-009",
+                  "id": "downunder-ctf-2025-main-beginner-009",
                   "name": "stonks",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/009-stonks",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/009-stonks",
                   "slug": "009-stonks"
                 },
                 {
                   "category": "beginner",
-                  "id": "downunderctf-2025-main-beginner-010",
+                  "id": "downunder-ctf-2025-main-beginner-010",
                   "name": "zeus",
-                  "path": "competitions/downunderctf/2025/rounds/main/beginner/010-zeus",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/beginner/010-zeus",
                   "slug": "010-zeus"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-001",
+                  "id": "downunder-ctf-2025-main-crypto-001",
                   "name": "SH_RSA",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/001-sh-rsa",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/001-sh-rsa",
                   "slug": "001-sh-rsa"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-002",
+                  "id": "downunder-ctf-2025-main-crypto-002",
                   "name": "Speak_Friend_and_Enter",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/002-speak-friend-and-enter",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/002-speak-friend-and-enter",
                   "slug": "002-speak-friend-and-enter"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-003",
+                  "id": "downunder-ctf-2025-main-crypto-003",
                   "name": "certvalidated",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/003-certvalidated",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/003-certvalidated",
                   "slug": "003-certvalidated"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-004",
+                  "id": "downunder-ctf-2025-main-crypto-004",
                   "name": "cheap_logs",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/004-cheap-logs",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/004-cheap-logs",
                   "slug": "004-cheap-logs"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-005",
+                  "id": "downunder-ctf-2025-main-crypto-005",
                   "name": "good_game_spawn_point",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/005-good-game-spawn-point",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/005-good-game-spawn-point",
                   "slug": "005-good-game-spawn-point"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-006",
+                  "id": "downunder-ctf-2025-main-crypto-006",
                   "name": "good_game_well_played",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/006-good-game-well-played",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/006-good-game-well-played",
                   "slug": "006-good-game-well-played"
                 },
                 {
                   "category": "crypto",
-                  "id": "downunderctf-2025-main-crypto-007",
+                  "id": "downunder-ctf-2025-main-crypto-007",
                   "name": "yet_another_login",
-                  "path": "competitions/downunderctf/2025/rounds/main/crypto/007-yet-another-login",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/crypto/007-yet-another-login",
                   "slug": "007-yet-another-login"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-001",
+                  "id": "downunder-ctf-2025-main-misc-001",
                   "name": "BeepBeep",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/001-beepbeep",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/001-beepbeep",
                   "slug": "001-beepbeep"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-002",
+                  "id": "downunder-ctf-2025-main-misc-002",
                   "name": "Fishy_Website",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/002-fishy-website",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/002-fishy-website",
                   "slug": "002-fishy-website"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-003",
+                  "id": "downunder-ctf-2025-main-misc-003",
                   "name": "Forensics_Golf",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/003-forensics-golf",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/003-forensics-golf",
                   "slug": "003-forensics-golf"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-004",
+                  "id": "downunder-ctf-2025-main-misc-004",
                   "name": "Mary_had_a_little_lambda",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/004-mary-had-a-little-lambda",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/004-mary-had-a-little-lambda",
                   "slug": "004-mary-had-a-little-lambda"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-005",
+                  "id": "downunder-ctf-2025-main-misc-005",
                   "name": "YoDawg",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/005-yodawg",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/005-yodawg",
                   "slug": "005-yodawg"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-006",
+                  "id": "downunder-ctf-2025-main-misc-006",
                   "name": "dualzip",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/006-dualzip",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/006-dualzip",
                   "slug": "006-dualzip"
                 },
                 {
                   "category": "misc",
-                  "id": "downunderctf-2025-main-misc-007",
+                  "id": "downunder-ctf-2025-main-misc-007",
                   "name": "scrapbooking",
-                  "path": "competitions/downunderctf/2025/rounds/main/misc/007-scrapbooking",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/misc/007-scrapbooking",
                   "slug": "007-scrapbooking"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2025-main-osint-001",
+                  "id": "downunder-ctf-2025-main-osint-001",
                   "name": "Look_at_all_those_chickensi",
-                  "path": "competitions/downunderctf/2025/rounds/main/osint/001-look-at-all-those-chickensi",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/osint/001-look-at-all-those-chickensi",
                   "slug": "001-look-at-all-those-chickensi"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2025-main-osint-002",
+                  "id": "downunder-ctf-2025-main-osint-002",
                   "name": "Love_GranniE",
-                  "path": "competitions/downunderctf/2025/rounds/main/osint/002-love-grannie",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/osint/002-love-grannie",
                   "slug": "002-love-grannie"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2025-main-osint-003",
+                  "id": "downunder-ctf-2025-main-osint-003",
                   "name": "Zer0C00l",
-                  "path": "competitions/downunderctf/2025/rounds/main/osint/003-zer0c00l",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/osint/003-zer0c00l",
                   "slug": "003-zer0c00l"
                 },
                 {
                   "category": "osint",
-                  "id": "downunderctf-2025-main-osint-004",
+                  "id": "downunder-ctf-2025-main-osint-004",
                   "name": "yippee",
-                  "path": "competitions/downunderctf/2025/rounds/main/osint/004-yippee",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/osint/004-yippee",
                   "slug": "004-yippee"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-001",
+                  "id": "downunder-ctf-2025-main-pwn-001",
                   "name": "BLAST",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/001-blast",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/001-blast",
                   "slug": "001-blast"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-002",
+                  "id": "downunder-ctf-2025-main-pwn-002",
                   "name": "Mysterious_Vault",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/002-mysterious-vault",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/002-mysterious-vault",
                   "slug": "002-mysterious-vault"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-003",
+                  "id": "downunder-ctf-2025-main-pwn-003",
                   "name": "Rolling_Around",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/003-rolling-around",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/003-rolling-around",
                   "slug": "003-rolling-around"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-004",
+                  "id": "downunder-ctf-2025-main-pwn-004",
                   "name": "backdoor",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/004-backdoor",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/004-backdoor",
                   "slug": "004-backdoor"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-005",
+                  "id": "downunder-ctf-2025-main-pwn-005",
                   "name": "entangled",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/005-entangled",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/005-entangled",
                   "slug": "005-entangled"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-006",
+                  "id": "downunder-ctf-2025-main-pwn-006",
                   "name": "entangled_revenge",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/006-entangled-revenge",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/006-entangled-revenge",
                   "slug": "006-entangled-revenge"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-007",
+                  "id": "downunder-ctf-2025-main-pwn-007",
                   "name": "fakeobj.py",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/007-fakeobj-py",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/007-fakeobj-py",
                   "slug": "007-fakeobj-py"
                 },
                 {
                   "category": "pwn",
-                  "id": "downunderctf-2025-main-pwn-008",
+                  "id": "downunder-ctf-2025-main-pwn-008",
                   "name": "rw.py",
-                  "path": "competitions/downunderctf/2025/rounds/main/pwn/008-rw-py",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/pwn/008-rw-py",
                   "slug": "008-rw-py"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2025-main-rev-001",
+                  "id": "downunder-ctf-2025-main-rev-001",
                   "name": "SwiftPasswordManager_ClickMe",
-                  "path": "competitions/downunderctf/2025/rounds/main/rev/001-swiftpasswordmanager-clickme",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/rev/001-swiftpasswordmanager-clickme",
                   "slug": "001-swiftpasswordmanager-clickme"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2025-main-rev-002",
+                  "id": "downunder-ctf-2025-main-rev-002",
                   "name": "SwiftPasswordManager_LoadMe",
-                  "path": "competitions/downunderctf/2025/rounds/main/rev/002-swiftpasswordmanager-loadme",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/rev/002-swiftpasswordmanager-loadme",
                   "slug": "002-swiftpasswordmanager-loadme"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2025-main-rev-003",
+                  "id": "downunder-ctf-2025-main-rev-003",
                   "name": "bilingual",
-                  "path": "competitions/downunderctf/2025/rounds/main/rev/003-bilingual",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/rev/003-bilingual",
                   "slug": "003-bilingual"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2025-main-rev-004",
+                  "id": "downunder-ctf-2025-main-rev-004",
                   "name": "godot",
-                  "path": "competitions/downunderctf/2025/rounds/main/rev/004-godot",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/rev/004-godot",
                   "slug": "004-godot"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2025-main-rev-005",
+                  "id": "downunder-ctf-2025-main-rev-005",
                   "name": "rocky",
-                  "path": "competitions/downunderctf/2025/rounds/main/rev/005-rocky",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/rev/005-rocky",
                   "slug": "005-rocky"
                 },
                 {
                   "category": "rev",
-                  "id": "downunderctf-2025-main-rev-006",
+                  "id": "downunder-ctf-2025-main-rev-006",
                   "name": "skippy",
-                  "path": "competitions/downunderctf/2025/rounds/main/rev/006-skippy",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/rev/006-skippy",
                   "slug": "006-skippy"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-001",
+                  "id": "downunder-ctf-2025-main-web-001",
                   "name": "More_Request_Handling",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/001-more-request-handling",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/001-more-request-handling",
                   "slug": "001-more-request-handling"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-002",
+                  "id": "downunder-ctf-2025-main-web-002",
                   "name": "Request_Handling",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/002-request-handling",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/002-request-handling",
                   "slug": "002-request-handling"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-003",
+                  "id": "downunder-ctf-2025-main-web-003",
                   "name": "Sweet_Treat",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/003-sweet-treat",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/003-sweet-treat",
                   "slug": "003-sweet-treat"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-004",
+                  "id": "downunder-ctf-2025-main-web-004",
                   "name": "gomail",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/004-gomail",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/004-gomail",
                   "slug": "004-gomail"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-005",
+                  "id": "downunder-ctf-2025-main-web-005",
                   "name": "legendary",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/005-legendary",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/005-legendary",
                   "slug": "005-legendary"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-006",
+                  "id": "downunder-ctf-2025-main-web-006",
                   "name": "mini_me",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/006-mini-me",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/006-mini-me",
                   "slug": "006-mini-me"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-007",
+                  "id": "downunder-ctf-2025-main-web-007",
                   "name": "off_dah_rails_m8",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/007-off-dah-rails-m8",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/007-off-dah-rails-m8",
                   "slug": "007-off-dah-rails-m8"
                 },
                 {
                   "category": "web",
-                  "id": "downunderctf-2025-main-web-008",
+                  "id": "downunder-ctf-2025-main-web-008",
                   "name": "sodium",
-                  "path": "competitions/downunderctf/2025/rounds/main/web/008-sodium",
+                  "path": "competitions/downunder-ctf/2025/rounds/main/web/008-sodium",
                   "slug": "008-sodium"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/downunderctf/2025/rounds/main"
+              "path": "competitions/downunder-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "downunderctf",
+      "id": "downunder-ctf",
       "name": "DownUnderCTF",
-      "path": "competitions/downunderctf"
+      "path": "competitions/downunder-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "K17 2025",
-          "path": "competitions/k17/2025",
+          "path": "competitions/k17-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "k17-2025-main-crypto-001",
+                  "id": "k17-ctf-2025-main-crypto-001",
                   "name": "el_camel",
-                  "path": "competitions/k17/2025/rounds/main/crypto/001-el-camel",
+                  "path": "competitions/k17-ctf/2025/rounds/main/crypto/001-el-camel",
                   "slug": "001-el-camel"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2025-main-crypto-002",
+                  "id": "k17-ctf-2025-main-crypto-002",
                   "name": "layers",
-                  "path": "competitions/k17/2025/rounds/main/crypto/002-layers",
+                  "path": "competitions/k17-ctf/2025/rounds/main/crypto/002-layers",
                   "slug": "002-layers"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2025-main-crypto-003",
+                  "id": "k17-ctf-2025-main-crypto-003",
                   "name": "pass_me_the_salt",
-                  "path": "competitions/k17/2025/rounds/main/crypto/003-pass-me-the-salt",
+                  "path": "competitions/k17-ctf/2025/rounds/main/crypto/003-pass-me-the-salt",
                   "slug": "003-pass-me-the-salt"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2025-main-crypto-004",
+                  "id": "k17-ctf-2025-main-crypto-004",
                   "name": "tricks",
-                  "path": "competitions/k17/2025/rounds/main/crypto/004-tricks",
+                  "path": "competitions/k17-ctf/2025/rounds/main/crypto/004-tricks",
                   "slug": "004-tricks"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2025-main-crypto-005",
+                  "id": "k17-ctf-2025-main-crypto-005",
                   "name": "worsehelp",
-                  "path": "competitions/k17/2025/rounds/main/crypto/005-worsehelp",
+                  "path": "competitions/k17-ctf/2025/rounds/main/crypto/005-worsehelp",
                   "slug": "005-worsehelp"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2025-main-misc-001",
+                  "id": "k17-ctf-2025-main-misc-001",
                   "name": "kaboom",
-                  "path": "competitions/k17/2025/rounds/main/misc/001-kaboom",
+                  "path": "competitions/k17-ctf/2025/rounds/main/misc/001-kaboom",
                   "slug": "001-kaboom"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2025-main-misc-002",
+                  "id": "k17-ctf-2025-main-misc-002",
                   "name": "ladies_first",
-                  "path": "competitions/k17/2025/rounds/main/misc/002-ladies-first",
+                  "path": "competitions/k17-ctf/2025/rounds/main/misc/002-ladies-first",
                   "slug": "002-ladies-first"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2025-main-misc-003",
+                  "id": "k17-ctf-2025-main-misc-003",
                   "name": "phished",
-                  "path": "competitions/k17/2025/rounds/main/misc/003-phished",
+                  "path": "competitions/k17-ctf/2025/rounds/main/misc/003-phished",
                   "slug": "003-phished"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2025-main-misc-004",
+                  "id": "k17-ctf-2025-main-misc-004",
                   "name": "smoothie",
-                  "path": "competitions/k17/2025/rounds/main/misc/004-smoothie",
+                  "path": "competitions/k17-ctf/2025/rounds/main/misc/004-smoothie",
                   "slug": "004-smoothie"
                 },
                 {
                   "category": "osint",
-                  "id": "k17-2025-main-osint-001",
+                  "id": "k17-ctf-2025-main-osint-001",
                   "name": "dinner",
-                  "path": "competitions/k17/2025/rounds/main/osint/001-dinner",
+                  "path": "competitions/k17-ctf/2025/rounds/main/osint/001-dinner",
                   "slug": "001-dinner"
                 },
                 {
                   "category": "osint",
-                  "id": "k17-2025-main-osint-002",
+                  "id": "k17-ctf-2025-main-osint-002",
                   "name": "radioactive",
-                  "path": "competitions/k17/2025/rounds/main/osint/002-radioactive",
+                  "path": "competitions/k17-ctf/2025/rounds/main/osint/002-radioactive",
                   "slug": "002-radioactive"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2025-main-pwn-001",
+                  "id": "k17-ctf-2025-main-pwn-001",
                   "name": "ezwins",
-                  "path": "competitions/k17/2025/rounds/main/pwn/001-ezwins",
+                  "path": "competitions/k17-ctf/2025/rounds/main/pwn/001-ezwins",
                   "slug": "001-ezwins"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2025-main-pwn-002",
+                  "id": "k17-ctf-2025-main-pwn-002",
                   "name": "holes",
-                  "path": "competitions/k17/2025/rounds/main/pwn/002-holes",
+                  "path": "competitions/k17-ctf/2025/rounds/main/pwn/002-holes",
                   "slug": "002-holes"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2025-main-pwn-003",
+                  "id": "k17-ctf-2025-main-pwn-003",
                   "name": "into_the_void",
-                  "path": "competitions/k17/2025/rounds/main/pwn/003-into-the-void",
+                  "path": "competitions/k17-ctf/2025/rounds/main/pwn/003-into-the-void",
                   "slug": "003-into-the-void"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2025-main-pwn-004",
+                  "id": "k17-ctf-2025-main-pwn-004",
                   "name": "singular_hole",
-                  "path": "competitions/k17/2025/rounds/main/pwn/004-singular-hole",
+                  "path": "competitions/k17-ctf/2025/rounds/main/pwn/004-singular-hole",
                   "slug": "004-singular-hole"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2025-main-pwn-005",
+                  "id": "k17-ctf-2025-main-pwn-005",
                   "name": "u_get_me_write",
-                  "path": "competitions/k17/2025/rounds/main/pwn/005-u-get-me-write",
+                  "path": "competitions/k17-ctf/2025/rounds/main/pwn/005-u-get-me-write",
                   "slug": "005-u-get-me-write"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2025-main-rev-001",
+                  "id": "k17-ctf-2025-main-rev-001",
                   "name": "bait_and_switch",
-                  "path": "competitions/k17/2025/rounds/main/rev/001-bait-and-switch",
+                  "path": "competitions/k17-ctf/2025/rounds/main/rev/001-bait-and-switch",
                   "slug": "001-bait-and-switch"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2025-main-rev-002",
+                  "id": "k17-ctf-2025-main-rev-002",
                   "name": "jumping",
-                  "path": "competitions/k17/2025/rounds/main/rev/002-jumping",
+                  "path": "competitions/k17-ctf/2025/rounds/main/rev/002-jumping",
                   "slug": "002-jumping"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2025-main-rev-003",
+                  "id": "k17-ctf-2025-main-rev-003",
                   "name": "moopsy",
-                  "path": "competitions/k17/2025/rounds/main/rev/003-moopsy",
+                  "path": "competitions/k17-ctf/2025/rounds/main/rev/003-moopsy",
                   "slug": "003-moopsy"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2025-main-rev-004",
+                  "id": "k17-ctf-2025-main-rev-004",
                   "name": "qna",
-                  "path": "competitions/k17/2025/rounds/main/rev/004-qna",
+                  "path": "competitions/k17-ctf/2025/rounds/main/rev/004-qna",
                   "slug": "004-qna"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2025-main-rev-005",
+                  "id": "k17-ctf-2025-main-rev-005",
                   "name": "secure_exam_browser",
-                  "path": "competitions/k17/2025/rounds/main/rev/005-secure-exam-browser",
+                  "path": "competitions/k17-ctf/2025/rounds/main/rev/005-secure-exam-browser",
                   "slug": "005-secure-exam-browser"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2025-main-web-001",
+                  "id": "k17-ctf-2025-main-web-001",
                   "name": "autofill",
-                  "path": "competitions/k17/2025/rounds/main/web/001-autofill",
+                  "path": "competitions/k17-ctf/2025/rounds/main/web/001-autofill",
                   "slug": "001-autofill"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2025-main-web-002",
+                  "id": "k17-ctf-2025-main-web-002",
                   "name": "betabuf",
-                  "path": "competitions/k17/2025/rounds/main/web/002-betabuf",
+                  "path": "competitions/k17-ctf/2025/rounds/main/web/002-betabuf",
                   "slug": "002-betabuf"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2025-main-web-003",
+                  "id": "k17-ctf-2025-main-web-003",
                   "name": "janus",
-                  "path": "competitions/k17/2025/rounds/main/web/003-janus",
+                  "path": "competitions/k17-ctf/2025/rounds/main/web/003-janus",
                   "slug": "003-janus"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2025-main-web-004",
+                  "id": "k17-ctf-2025-main-web-004",
                   "name": "pwnable_document_format",
-                  "path": "competitions/k17/2025/rounds/main/web/004-pwnable-document-format",
+                  "path": "competitions/k17-ctf/2025/rounds/main/web/004-pwnable-document-format",
                   "slug": "004-pwnable-document-format"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/k17/2025/rounds/main"
+              "path": "competitions/k17-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
@@ -2489,424 +2489,424 @@
         {
           "divisions": [],
           "name": "K17 2026",
-          "path": "competitions/k17/2026",
+          "path": "competitions/k17-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "k17-2026-main-crypto-001",
+                  "id": "k17-ctf-2026-main-crypto-001",
                   "name": "blowfish",
-                  "path": "competitions/k17/2026/rounds/main/crypto/001-blowfish",
+                  "path": "competitions/k17-ctf/2026/rounds/main/crypto/001-blowfish",
                   "slug": "001-blowfish"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2026-main-crypto-002",
+                  "id": "k17-ctf-2026-main-crypto-002",
                   "name": "cry_pto",
-                  "path": "competitions/k17/2026/rounds/main/crypto/002-cry-pto",
+                  "path": "competitions/k17-ctf/2026/rounds/main/crypto/002-cry-pto",
                   "slug": "002-cry-pto"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2026-main-crypto-003",
+                  "id": "k17-ctf-2026-main-crypto-003",
                   "name": "cryjail",
-                  "path": "competitions/k17/2026/rounds/main/crypto/003-cryjail",
+                  "path": "competitions/k17-ctf/2026/rounds/main/crypto/003-cryjail",
                   "slug": "003-cryjail"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2026-main-crypto-004",
+                  "id": "k17-ctf-2026-main-crypto-004",
                   "name": "leaky_rsa",
-                  "path": "competitions/k17/2026/rounds/main/crypto/004-leaky-rsa",
+                  "path": "competitions/k17-ctf/2026/rounds/main/crypto/004-leaky-rsa",
                   "slug": "004-leaky-rsa"
                 },
                 {
                   "category": "crypto",
-                  "id": "k17-2026-main-crypto-005",
+                  "id": "k17-ctf-2026-main-crypto-005",
                   "name": "shamir_secret_spilling",
-                  "path": "competitions/k17/2026/rounds/main/crypto/005-shamir-secret-spilling",
+                  "path": "competitions/k17-ctf/2026/rounds/main/crypto/005-shamir-secret-spilling",
                   "slug": "005-shamir-secret-spilling"
                 },
                 {
                   "category": "forensics",
-                  "id": "k17-2026-main-forensics-001",
+                  "id": "k17-ctf-2026-main-forensics-001",
                   "name": "close_enough",
-                  "path": "competitions/k17/2026/rounds/main/forensics/001-close-enough",
+                  "path": "competitions/k17-ctf/2026/rounds/main/forensics/001-close-enough",
                   "slug": "001-close-enough"
                 },
                 {
                   "category": "forensics",
-                  "id": "k17-2026-main-forensics-002",
+                  "id": "k17-ctf-2026-main-forensics-002",
                   "name": "get_fixed_boi",
-                  "path": "competitions/k17/2026/rounds/main/forensics/002-get-fixed-boi",
+                  "path": "competitions/k17-ctf/2026/rounds/main/forensics/002-get-fixed-boi",
                   "slug": "002-get-fixed-boi"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-001",
+                  "id": "k17-ctf-2026-main-misc-001",
                   "name": "P_NP",
-                  "path": "competitions/k17/2026/rounds/main/misc/001-p-np",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/001-p-np",
                   "slug": "001-p-np"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-002",
+                  "id": "k17-ctf-2026-main-misc-002",
                   "name": "archive_trap",
-                  "path": "competitions/k17/2026/rounds/main/misc/002-archive-trap",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/002-archive-trap",
                   "slug": "002-archive-trap"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-003",
+                  "id": "k17-ctf-2026-main-misc-003",
                   "name": "online_roulette",
-                  "path": "competitions/k17/2026/rounds/main/misc/003-online-roulette",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/003-online-roulette",
                   "slug": "003-online-roulette"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-004",
+                  "id": "k17-ctf-2026-main-misc-004",
                   "name": "prime_calc",
-                  "path": "competitions/k17/2026/rounds/main/misc/004-prime-calc",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/004-prime-calc",
                   "slug": "004-prime-calc"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-005",
+                  "id": "k17-ctf-2026-main-misc-005",
                   "name": "spot",
-                  "path": "competitions/k17/2026/rounds/main/misc/005-spot",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/005-spot",
                   "slug": "005-spot"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-006",
+                  "id": "k17-ctf-2026-main-misc-006",
                   "name": "sudo_but_good",
-                  "path": "competitions/k17/2026/rounds/main/misc/006-sudo-but-good",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/006-sudo-but-good",
                   "slug": "006-sudo-but-good"
                 },
                 {
                   "category": "misc",
-                  "id": "k17-2026-main-misc-007",
+                  "id": "k17-ctf-2026-main-misc-007",
                   "name": "verify_you_are_human",
-                  "path": "competitions/k17/2026/rounds/main/misc/007-verify-you-are-human",
+                  "path": "competitions/k17-ctf/2026/rounds/main/misc/007-verify-you-are-human",
                   "slug": "007-verify-you-are-human"
                 },
                 {
                   "category": "osint",
-                  "id": "k17-2026-main-osint-001",
+                  "id": "k17-ctf-2026-main-osint-001",
                   "name": "larpfest",
-                  "path": "competitions/k17/2026/rounds/main/osint/001-larpfest",
+                  "path": "competitions/k17-ctf/2026/rounds/main/osint/001-larpfest",
                   "slug": "001-larpfest"
                 },
                 {
                   "category": "osint",
-                  "id": "k17-2026-main-osint-002",
+                  "id": "k17-ctf-2026-main-osint-002",
                   "name": "rainier",
-                  "path": "competitions/k17/2026/rounds/main/osint/002-rainier",
+                  "path": "competitions/k17-ctf/2026/rounds/main/osint/002-rainier",
                   "slug": "002-rainier"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-001",
+                  "id": "k17-ctf-2026-main-pwn-001",
                   "name": "big_win",
-                  "path": "competitions/k17/2026/rounds/main/pwn/001-big-win",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/001-big-win",
                   "slug": "001-big-win"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-002",
+                  "id": "k17-ctf-2026-main-pwn-002",
                   "name": "huge_binary_1",
-                  "path": "competitions/k17/2026/rounds/main/pwn/002-huge-binary-1",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/002-huge-binary-1",
                   "slug": "002-huge-binary-1"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-003",
+                  "id": "k17-ctf-2026-main-pwn-003",
                   "name": "huge_binary_2",
-                  "path": "competitions/k17/2026/rounds/main/pwn/003-huge-binary-2",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/003-huge-binary-2",
                   "slug": "003-huge-binary-2"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-004",
+                  "id": "k17-ctf-2026-main-pwn-004",
                   "name": "ihyh",
-                  "path": "competitions/k17/2026/rounds/main/pwn/004-ihyh",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/004-ihyh",
                   "slug": "004-ihyh"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-005",
+                  "id": "k17-ctf-2026-main-pwn-005",
                   "name": "java_notes",
-                  "path": "competitions/k17/2026/rounds/main/pwn/005-java-notes",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/005-java-notes",
                   "slug": "005-java-notes"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-006",
+                  "id": "k17-ctf-2026-main-pwn-006",
                   "name": "make_a_wish",
-                  "path": "competitions/k17/2026/rounds/main/pwn/006-make-a-wish",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/006-make-a-wish",
                   "slug": "006-make-a-wish"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-007",
+                  "id": "k17-ctf-2026-main-pwn-007",
                   "name": "not_json",
-                  "path": "competitions/k17/2026/rounds/main/pwn/007-not-json",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/007-not-json",
                   "slug": "007-not-json"
                 },
                 {
                   "category": "pwn",
-                  "id": "k17-2026-main-pwn-008",
+                  "id": "k17-ctf-2026-main-pwn-008",
                   "name": "waf",
-                  "path": "competitions/k17/2026/rounds/main/pwn/008-waf",
+                  "path": "competitions/k17-ctf/2026/rounds/main/pwn/008-waf",
                   "slug": "008-waf"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2026-main-rev-001",
+                  "id": "k17-ctf-2026-main-rev-001",
                   "name": "Evilgram",
-                  "path": "competitions/k17/2026/rounds/main/rev/001-evilgram",
+                  "path": "competitions/k17-ctf/2026/rounds/main/rev/001-evilgram",
                   "slug": "001-evilgram"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2026-main-rev-002",
+                  "id": "k17-ctf-2026-main-rev-002",
                   "name": "etch_a_sketch",
-                  "path": "competitions/k17/2026/rounds/main/rev/002-etch-a-sketch",
+                  "path": "competitions/k17-ctf/2026/rounds/main/rev/002-etch-a-sketch",
                   "slug": "002-etch-a-sketch"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2026-main-rev-003",
+                  "id": "k17-ctf-2026-main-rev-003",
                   "name": "monoid",
-                  "path": "competitions/k17/2026/rounds/main/rev/003-monoid",
+                  "path": "competitions/k17-ctf/2026/rounds/main/rev/003-monoid",
                   "slug": "003-monoid"
                 },
                 {
                   "category": "rev",
-                  "id": "k17-2026-main-rev-004",
+                  "id": "k17-ctf-2026-main-rev-004",
                   "name": "srev",
-                  "path": "competitions/k17/2026/rounds/main/rev/004-srev",
+                  "path": "competitions/k17-ctf/2026/rounds/main/rev/004-srev",
                   "slug": "004-srev"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2026-main-web-001",
+                  "id": "k17-ctf-2026-main-web-001",
                   "name": "DriveOne",
-                  "path": "competitions/k17/2026/rounds/main/web/001-driveone",
+                  "path": "competitions/k17-ctf/2026/rounds/main/web/001-driveone",
                   "slug": "001-driveone"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2026-main-web-002",
+                  "id": "k17-ctf-2026-main-web-002",
                   "name": "macrohard_azuer",
-                  "path": "competitions/k17/2026/rounds/main/web/002-macrohard-azuer",
+                  "path": "competitions/k17-ctf/2026/rounds/main/web/002-macrohard-azuer",
                   "slug": "002-macrohard-azuer"
                 },
                 {
                   "category": "web",
-                  "id": "k17-2026-main-web-003",
+                  "id": "k17-ctf-2026-main-web-003",
                   "name": "whatsNew",
-                  "path": "competitions/k17/2026/rounds/main/web/003-whatsnew",
+                  "path": "competitions/k17-ctf/2026/rounds/main/web/003-whatsnew",
                   "slug": "003-whatsnew"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/k17/2026/rounds/main"
+              "path": "competitions/k17-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "k17",
+      "id": "k17-ctf",
       "name": "K17",
-      "path": "competitions/k17"
+      "path": "competitions/k17-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "OutbackOverflow 2026",
-          "path": "competitions/outbackoverflow/2026",
+          "path": "competitions/outbackoverflow-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "outbackoverflow-2026-main-crypto-001",
+                  "id": "outbackoverflow-ctf-2026-main-crypto-001",
                   "name": "Bake_Or_Base",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/crypto/001-bake-or-base",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/crypto/001-bake-or-base",
                   "slug": "001-bake-or-base"
                 },
                 {
                   "category": "crypto",
-                  "id": "outbackoverflow-2026-main-crypto-002",
+                  "id": "outbackoverflow-ctf-2026-main-crypto-002",
                   "name": "Predictable_Logs",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/crypto/002-predictable-logs",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/crypto/002-predictable-logs",
                   "slug": "002-predictable-logs"
                 },
                 {
                   "category": "crypto",
-                  "id": "outbackoverflow-2026-main-crypto-003",
+                  "id": "outbackoverflow-ctf-2026-main-crypto-003",
                   "name": "The_Onion",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/crypto/003-the-onion",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/crypto/003-the-onion",
                   "slug": "003-the-onion"
                 },
                 {
                   "category": "crypto",
-                  "id": "outbackoverflow-2026-main-crypto-004",
+                  "id": "outbackoverflow-ctf-2026-main-crypto-004",
                   "name": "Triple_Trouble",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/crypto/004-triple-trouble",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/crypto/004-triple-trouble",
                   "slug": "004-triple-trouble"
                 },
                 {
                   "category": "crypto",
-                  "id": "outbackoverflow-2026-main-crypto-005",
+                  "id": "outbackoverflow-ctf-2026-main-crypto-005",
                   "name": "Unknown_Encoding",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/crypto/005-unknown-encoding",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/crypto/005-unknown-encoding",
                   "slug": "005-unknown-encoding"
                 },
                 {
                   "category": "forensics",
-                  "id": "outbackoverflow-2026-main-forensics-001",
+                  "id": "outbackoverflow-ctf-2026-main-forensics-001",
                   "name": "DisgruntledDev_I",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/forensics/001-disgruntleddev-i",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/forensics/001-disgruntleddev-i",
                   "slug": "001-disgruntleddev-i"
                 },
                 {
                   "category": "forensics",
-                  "id": "outbackoverflow-2026-main-forensics-002",
+                  "id": "outbackoverflow-ctf-2026-main-forensics-002",
                   "name": "Hidden_In_The_Streams",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/forensics/002-hidden-in-the-streams",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/forensics/002-hidden-in-the-streams",
                   "slug": "002-hidden-in-the-streams"
                 },
                 {
                   "category": "forensics",
-                  "id": "outbackoverflow-2026-main-forensics-003",
+                  "id": "outbackoverflow-ctf-2026-main-forensics-003",
                   "name": "Mining_And_Crafting",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/forensics/003-mining-and-crafting",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/forensics/003-mining-and-crafting",
                   "slug": "003-mining-and-crafting"
                 },
                 {
                   "category": "forensics",
-                  "id": "outbackoverflow-2026-main-forensics-004",
+                  "id": "outbackoverflow-ctf-2026-main-forensics-004",
                   "name": "No_Caller_ID",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/forensics/004-no-caller-id",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/forensics/004-no-caller-id",
                   "slug": "004-no-caller-id"
                 },
                 {
                   "category": "forensics",
-                  "id": "outbackoverflow-2026-main-forensics-005",
+                  "id": "outbackoverflow-ctf-2026-main-forensics-005",
                   "name": "Transmission_Received",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/forensics/005-transmission-received",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/forensics/005-transmission-received",
                   "slug": "005-transmission-received"
                 },
                 {
                   "category": "misc",
-                  "id": "outbackoverflow-2026-main-misc-001",
+                  "id": "outbackoverflow-ctf-2026-main-misc-001",
                   "name": "Broken_Memories",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/misc/001-broken-memories",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/misc/001-broken-memories",
                   "slug": "001-broken-memories"
                 },
                 {
                   "category": "osint",
-                  "id": "outbackoverflow-2026-main-osint-001",
+                  "id": "outbackoverflow-ctf-2026-main-osint-001",
                   "name": "Conspiracy_Theory",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/osint/001-conspiracy-theory",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/osint/001-conspiracy-theory",
                   "slug": "001-conspiracy-theory"
                 },
                 {
                   "category": "rev",
-                  "id": "outbackoverflow-2026-main-rev-001",
+                  "id": "outbackoverflow-ctf-2026-main-rev-001",
                   "name": "Hardcoded",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/rev/001-hardcoded",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/rev/001-hardcoded",
                   "slug": "001-hardcoded"
                 },
                 {
                   "category": "rev",
-                  "id": "outbackoverflow-2026-main-rev-002",
+                  "id": "outbackoverflow-ctf-2026-main-rev-002",
                   "name": "Rotate_and_Hide",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/rev/002-rotate-and-hide",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/rev/002-rotate-and-hide",
                   "slug": "002-rotate-and-hide"
                 },
                 {
                   "category": "rev",
-                  "id": "outbackoverflow-2026-main-rev-003",
+                  "id": "outbackoverflow-ctf-2026-main-rev-003",
                   "name": "Snake_Charmer",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/rev/003-snake-charmer",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/rev/003-snake-charmer",
                   "slug": "003-snake-charmer"
                 },
                 {
                   "category": "rev",
-                  "id": "outbackoverflow-2026-main-rev-004",
+                  "id": "outbackoverflow-ctf-2026-main-rev-004",
                   "name": "Spinning_State",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/rev/004-spinning-state",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/rev/004-spinning-state",
                   "slug": "004-spinning-state"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-001",
+                  "id": "outbackoverflow-ctf-2026-main-stego-001",
                   "name": "Echoes_in_the_Static",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/001-echoes-in-the-static",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/001-echoes-in-the-static",
                   "slug": "001-echoes-in-the-static"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-002",
+                  "id": "outbackoverflow-ctf-2026-main-stego-002",
                   "name": "Lullaby",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/002-lullaby",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/002-lullaby",
                   "slug": "002-lullaby"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-003",
+                  "id": "outbackoverflow-ctf-2026-main-stego-003",
                   "name": "Message_In_A_Bottle",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/003-message-in-a-bottle",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/003-message-in-a-bottle",
                   "slug": "003-message-in-a-bottle"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-004",
+                  "id": "outbackoverflow-ctf-2026-main-stego-004",
                   "name": "Nothing_To_See_Here",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/004-nothing-to-see-here",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/004-nothing-to-see-here",
                   "slug": "004-nothing-to-see-here"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-005",
+                  "id": "outbackoverflow-ctf-2026-main-stego-005",
                   "name": "Postcard_From_Nowhere",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/005-postcard-from-nowhere",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/005-postcard-from-nowhere",
                   "slug": "005-postcard-from-nowhere"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-006",
+                  "id": "outbackoverflow-ctf-2026-main-stego-006",
                   "name": "Sardines",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/006-sardines",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/006-sardines",
                   "slug": "006-sardines"
                 },
                 {
                   "category": "stego",
-                  "id": "outbackoverflow-2026-main-stego-007",
+                  "id": "outbackoverflow-ctf-2026-main-stego-007",
                   "name": "The_Keepers_Ledger",
-                  "path": "competitions/outbackoverflow/2026/rounds/main/stego/007-the-keepers-ledger",
+                  "path": "competitions/outbackoverflow-ctf/2026/rounds/main/stego/007-the-keepers-ledger",
                   "slug": "007-the-keepers-ledger"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/outbackoverflow/2026/rounds/main"
+              "path": "competitions/outbackoverflow-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "outbackoverflow",
+      "id": "outbackoverflow-ctf",
       "name": "OutbackOverflow",
-      "path": "competitions/outbackoverflow"
+      "path": "competitions/outbackoverflow-ctf"
     },
     {
       "editions": [

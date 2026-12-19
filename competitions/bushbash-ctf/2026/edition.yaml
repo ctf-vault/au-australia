@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bushbash-ctf-2026
+competition_id: bushbash-ctf
+year: 2026
+name: BushBash 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-07-31'
+  end: '2026-08-02'
+statistics:
+  participant_count: 147
+  challenge_count: null
+references:
+- title: CTFtime event 3372
+  url: https://ctftime.org/event/3372/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BushBash/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
